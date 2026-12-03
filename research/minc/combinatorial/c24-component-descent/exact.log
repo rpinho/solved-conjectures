@@ -1,0 +1,12 @@
+order  3:    2 orbits,    1 switches
+order  4:    3 orbits,    2 switches
+order  5:    6 orbits,    5 switches
+order  6:   10 orbits,   10 switches
+order  7:   18 orbits,   19 switches
+order  8:   29 orbits,   34 switches
+order  9:   49 orbits,   62 switches
+order 10:   81 orbits,  112 switches
+order 11:  131 orbits,  193 switches
+order 12:  213 orbits,  339 switches
+{'direct sums': 39, 'ties': 2, 'injection comparisons': 13964, 'orbits': 542, 'switches': 777}
+120 additional switches with arbitrary outside boards
