@@ -1,0 +1,9 @@
+# Independent referee
+
+**HOLDS.** Claude Opus 5.5 independently derived the normalized gap and its $O((H+1)/n)$ error. It bounded the error by comparing with a binary board aligned along a cheapest permutation. It also rebuilt the lower bound over all collision counts above $H$, using the Taylor estimate up to $C=n$, local absolute stability on the rest of the small-radius ball, and the selected-column capacity bound beyond that ball.
+
+Claude Opus 5.5 rebuilt the calculation in a separate directory from the theorem statement and the earlier analytic estimates. It interpolated the centered permanent polynomial from exact rational Ryser evaluations. All 12 interpolation tests through order seven reproduced the quadratic and cubic terms. Direct rational calculations on ten further integer boards confirmed the identities that express them in terms of the collision count and the sum of entrywise third binomial coefficients.
+
+An independent exhaustive C replay evaluated every labeled matrix of margins $n-1$ at orders three, four, and five by direct permutation sums. It checked 21, 2,008, and 2,224,955 matrices respectively. At order four the first overlap is at cutoff two. The largest permanent at or below the cutoff is 13 and the smallest above it is 12. At order five the first overlap is the known tie at cutoff one. The replay also checked the permutation cost bound on every matrix in these orders.
+
+The independently written signed matching counter found an exact inversion at order 1,000 and cutoff 78. One board has a single entry equal to 13 and the other has 79 doubles. The primary checker reproduced the inversion. Its exact difference divided by $D_{998}$ lies between $-0.149402$ and $-0.149401$. The large-order comparisons certify specified witnesses. The argument for the unrestricted extrema uses the analytical estimates in Lavi's preprint and applies asymptotically at margin $n-1$.
