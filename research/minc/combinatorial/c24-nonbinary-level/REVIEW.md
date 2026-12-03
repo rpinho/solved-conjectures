@@ -1,0 +1,9 @@
+# Independent review
+
+Claude Opus 5.5 independently rebuilt the signed-block comparison from the matching expansion and verified it against direct permanents. It derived a separate uniform localization and collision bound from the same capacity and centered-coefficient inputs. It identified the earlier strict-switch thresholds as the dependencies of the matching-count statements. The exact certificate includes 251 signed-block identities through order 128 and 11 direct permutation checks.
+
+For orders 197 through 599, Claude Sonnet 5.5 separately rebuilt the conversion from the radius bounds to an integer collision cap and independently reproduced all 403 certificates. It enumerated 297,000 signed order-six complements with two doubles, yielding four rook-polynomial classes, and confirmed strictness for each of those classes over the 403 orders. The written proof covers the final switch at all orders using the paired configuration.
+
+Claude Sonnet 5.5 independently reconstructed the exact integer pruning, orbit coverage, and recurrence for the order-nine search, and recovered both witness permanents by signed rook expansion. Its review was static. It identified the cutoff-specific agreement of the weight and lexicographic profile orders as essential. The generator asserts that agreement before exporting the tables. The complete exact replay covered all 32 shards, and each reported witness was checked by direct permutation summation and Ryser's formula. The only attaining nonbinary leaf certifies one orbit. A sanitizer control at order four reproduced the minima from an independent exhaustive search of all 2,008 labeled boards. All eight control shards also reproduced the unsharded run's retained counts.
+
+The results are restricted to the ranges and margins of the two proofs. [First nonbinary level](NONBINARY_LEVEL.md) · [Order-nine certificate](ORDER_NINE.md).

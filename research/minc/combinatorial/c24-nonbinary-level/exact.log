@@ -1,0 +1,21 @@
+order 9, margin 8, all 32 shards
+binary: 1 leaves, minimum 133496 at 1 leaves, 1 witnesses checked
+1 1 1 1 1 1 1 1 0
+1 1 1 1 1 1 1 0 1
+1 1 1 1 1 1 0 1 1
+1 1 1 1 1 0 1 1 1
+1 1 1 1 0 1 1 1 1
+1 1 1 0 1 1 1 1 1
+1 1 0 1 1 1 1 1 1
+1 0 1 1 1 1 1 1 1
+0 1 1 1 1 1 1 1 1
+nonbinary: 33357769 leaves, minimum 135880 at 1 leaves, 1 witnesses checked
+2 1 1 1 1 1 1 0 0
+1 1 1 1 1 1 0 1 1
+1 1 1 1 1 0 1 1 1
+1 1 1 1 0 1 1 1 1
+1 1 1 0 1 1 1 1 1
+1 1 0 1 1 1 1 1 1
+1 0 1 1 1 1 1 1 1
+0 1 1 1 1 1 1 1 1
+0 1 1 1 1 1 1 1 1
