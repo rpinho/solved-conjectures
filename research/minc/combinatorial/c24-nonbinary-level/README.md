@@ -9,3 +9,5 @@ At common integer margin $n-1$ and order $n\ge197$, the smallest nonbinary perma
 - [Exact arithmetic](verify_gap.py) and [replay output](gap-exact.log)
 
 Run `python3 verify_gap.py` from this directory. The verifier imports the shared radius routines from [the earlier derangement minimum calculation](https://github.com/1337isnot1337/solved-conjectures/issues/139#issuecomment-7374865983). The numerical inputs depend on [Lavi's capacity and centered coefficient bounds](https://yair-lavi.com/publications/zero-diagonal-permanent-minimum/paper.pdf). This is partial work on [Minc Conjecture 24](https://yair-lavi.com/mincs-list/conjecture-24/index.html).
+
+The [extension to bounded collision counts](COLLISION_LEVELS.md) gives a formula for the lowest permanent values for any fixed collision bound at sufficiently large order, and identifies the first six values from order 199. Run `python3 verify_levels.py` to reproduce the [exact certificates](levels-exact.log).
