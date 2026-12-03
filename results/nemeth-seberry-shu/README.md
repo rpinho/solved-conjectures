@@ -5,6 +5,7 @@ The 1979 conjecture predicted only $O(p)$ distinct permanent values among all bi
 - [Proof, checked in Lean](PROOF.md)
 - [Original written disproof](../../docs/nss/original-disproof.md)
 - [Lean bound on weighted counts of numbered cores](../../lean/Conjectures/NemethSeberryShuCoreCountBounds.lean) for the middle-density refinement by Cinna Davis and GPT-6.2 Astra. It converts a count of numbered encodings into the weighted majorant.
+- [Lean cardinality of numbered core encodings](../../lean/Conjectures/NemethSeberryShuCoreEncoding.lean) retains the vertex factorial in the middle-density refinement by Cinna Davis and GPT-6.2 Astra.
 - [Per-row quadratic refinement](../../docs/nss/quadratic-refinement.md) and [longer manuscript](../../docs/nss/manuscript.md)
 - [Lean core summation bound](../../lean/Conjectures/NemethSeberryShuCoreSum.lean) for the low-degree graph count in the middle-density refinement of Cinna Davis and GPT-6.2 Astra
 - [Lean Fourier path bound](../../lean/Conjectures/NemethSeberryShuRookPath.lean) and [weighted centered coefficient bound](../../lean/Conjectures/NemethSeberryShuWeightedCoefficient.lean) for the middle-density refinement by Cinna Davis and GPT-6.2 Astra
