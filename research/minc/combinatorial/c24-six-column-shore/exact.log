@@ -1,0 +1,127 @@
+columns 2
+  (0,0,0): 0 boards, 0 profiles
+  (0,0,1): 0 boards, 0 profiles
+  (0,1,0): 0 boards, 0 profiles
+  (0,1,1): 0 boards, 0 profiles
+  (0,1,2): 1 boards, 1 profiles
+  far (0,0,0): (2,2,2)
+  far (0,1,2): (2,2,2)
+  capped profiles: 1
+  caps lacking strict coordinatewise descent:
+columns 3
+  (0,0,0): 1 boards, 1 profiles
+  (0,0,1): 1 boards, 1 profiles
+  (0,1,0): 1 boards, 1 profiles
+  (0,1,1): 1 boards, 1 profiles
+  (0,1,2): 1 boards, 1 profiles
+  far (0,0,0): (3,3,3)
+  equal weights: 9 < 10
+  far (0,1,2): (2,4,4) (3,3,3) (4,2,4) (4,4,2)
+  capped profiles: 1
+  caps lacking strict coordinatewise descent:
+    (2,4,4) tie: 3 3 3
+columns 4
+  (0,0,0): 1 boards, 1 profiles
+  (0,0,1): 2 boards, 2 profiles
+  (0,1,0): 2 boards, 2 profiles
+  (0,1,1): 2 boards, 2 profiles
+  (0,1,2): 7 boards, 4 profiles
+  far (0,0,0): (4,4,4)
+  equal weights: 12 < 15
+  far (0,1,2): (3,6,6) (4,4,4) (6,3,6) (6,6,3)
+  capped profiles: 4
+  caps lacking strict coordinatewise descent:
+    (3,6,6) tie: 6 5 3 7
+columns 5
+  (0,0,0): 5 boards, 2 profiles
+  (0,0,1): 7 boards, 5 profiles
+  (0,1,0): 7 boards, 5 profiles
+  (0,1,1): 9 boards, 5 profiles
+  (0,1,2): 35 boards, 17 profiles
+  far (0,0,0): (4,8,8) (5,6,6) (6,5,6) (6,6,5) (8,4,8) (8,8,4)
+  equal weights: 17 < 20
+  far (0,1,2): (4,8,8) (5,6,6) (6,5,6) (6,6,5) (8,4,8) (8,8,4)
+  capped profiles: 13
+  caps lacking strict coordinatewise descent:
+    (4,8,8) tie: 12 3 3 14 13
+columns 6
+  (0,0,0): 25 boards, 4 profiles
+  (0,0,1): 32 boards, 13 profiles
+  (0,1,0): 32 boards, 13 profiles
+  (0,1,1): 42 boards, 13 profiles
+  (0,1,2): 211 boards, 70 profiles
+  far (0,0,0): (6,12,12) (7,8,9) (7,9,8) (8,7,9) (8,8,8) (8,9,7) (9,7,8) (9,8,7) (12,6,12) (12,12,6)
+  equal weights: 24 < 28
+  far (0,1,2): (4,16,16) (5,12,12) (6,11,11) (7,8,9) (7,9,8) (8,7,9) (8,8,8) (8,9,7) (9,7,8) (9,8,7) (11,6,11) (11,11,6) (12,5,12) (12,12,5) (16,4,16) (16,16,4)
+  capped profiles: 47
+  caps lacking strict coordinatewise descent:
+    (5,12,12) tie: 24 6 5 28 19 11
+    (6,10,12) no domination: 24 6 17 22 13 11
+    (6,10,14) no domination: 24 6 17 28 11 7
+    (6,12,10) no domination: 24 20 3 19 14 13
+    (6,14,10) no domination: 24 20 3 26 13 7
+columns 7
+  (0,0,0): 161 boards, 8 profiles
+  (0,0,1): 193 boards, 38 profiles
+  (0,1,0): 193 boards, 38 profiles
+  (0,1,1): 243 boards, 38 profiles
+  (0,1,2): 1418 boards, 287 profiles
+  far (0,0,0): (8,16,16) (9,12,12) (10,11,12) (10,12,11) (11,10,12) (11,11,11) (11,12,10) (12,9,12) (12,10,11) (12,11,10) (12,12,9) (16,8,16) (16,16,8)
+  equal weights: 33 < 39
+  far (0,1,2): (6,24,24) (7,17,17) (8,16,16) (9,12,12) (10,11,12) (10,12,11) (11,10,12) (11,11,11) (11,12,10) (12,9,12) (12,10,11) (12,11,10) (12,12,9) (16,8,16) (16,16,8) (17,7,17) (17,17,7) (24,6,24) (24,24,6)
+  capped profiles: 198
+  caps lacking strict coordinatewise descent:
+    (7,16,18) no domination: 48 12 10 52 35 25 7
+    (7,16,20) no domination: 48 12 10 52 35 19 13
+    (7,18,16) no domination: 48 12 10 50 37 25 7
+    (7,20,16) no domination: 48 12 10 50 37 21 11
+    (8,14,18) no domination: 48 12 34 41 28 19 7
+    (8,14,20) no domination: 48 12 34 49 28 11 7
+    (8,16,16) tie: 48 12 3 42 37 25 22
+    (8,18,14) no domination: 48 40 6 37 25 22 11
+    (8,20,14) no domination: 48 40 6 49 22 13 11
+  witness (7,17,17) ports (0,1,1): 96 16 104 70 37 25 19 14
+columns 8
+  (0,0,0): 1112 boards, 18 profiles
+  (0,0,1): 1305 boards, 115 profiles
+  (0,1,0): 1305 boards, 115 profiles
+  (0,1,1): 1611 boards, 115 profiles
+  (0,1,2): 10844 boards, 1064 profiles
+  far (0,0,0): (8,32,32) (10,24,24) (12,18,18) (13,16,18) (13,17,17) (13,18,16) (14,14,14) (16,13,18) (16,18,13) (17,13,17) (17,17,13) (18,12,18) (18,13,16) (18,16,13) (18,18,12) (24,10,24) (24,24,10) (32,8,32) (32,32,8)
+  equal weights: 42 < 54
+  far (0,1,2): (8,32,32) (9,24,24) (10,23,23) (11,22,22) (12,18,18) (13,16,18) (13,17,17) (13,18,16) (14,14,14) (16,13,18) (16,18,13) (17,13,17) (17,17,13) (18,12,18) (18,13,16) (18,16,13) (18,18,12) (22,11,22) (22,22,11) (23,10,23) (23,23,10) (24,9,24) (24,24,9) (32,8,32) (32,32,8)
+  capped profiles: 788
+  caps lacking strict coordinatewise descent:
+    (9,24,24) tie: 96 24 20 112 67 35 14 13
+    (10,22,24) no domination: 96 24 6 112 69 44 19 11
+    (10,22,26) no domination: 96 24 6 100 67 56 19 13
+    (10,22,28) no domination: 96 24 6 100 69 56 19 11
+    (10,24,22) no domination: 96 24 6 100 81 50 13 11
+    (10,26,22) no domination: 96 24 6 100 81 42 19 13
+    (10,28,22) no domination: 96 24 6 112 70 49 13 11
+    (11,20,24) no domination: 96 24 6 84 67 56 35 13
+    (11,20,26) no domination: 96 24 6 84 67 56 37 11
+    (11,20,28) no domination: 96 24 6 112 69 37 26 11
+    (11,22,22) tie: 96 24 6 81 70 56 37 11
+    (11,24,20) no domination: 96 24 6 81 70 49 44 11
+    (11,26,20) no domination: 96 24 6 81 70 44 41 19
+    (11,28,20) no domination: 96 24 6 100 81 49 14 11
+columns 9
+  (0,0,0): 8787 boards, 32 profiles
+  (0,0,1): 10092 boards, 317 profiles
+  (0,1,0): 10092 boards, 317 profiles
+  (0,1,1): 12149 boards, 317 profiles
+  (0,1,2): 91746 boards, 4593 profiles
+  far (0,0,0): (12,48,48) (14,32,36) (14,34,34) (14,36,32) (16,26,26) (17,23,23) (18,22,22) (19,21,21) (20,20,20) (21,19,21) (21,21,19) (22,18,22) (22,22,18) (23,17,23) (23,23,17) (26,16,26) (26,26,16) (32,14,36) (32,36,14) (34,14,34) (34,34,14) (36,14,32) (36,32,14) (48,12,48) (48,48,12)
+  equal weights: 60 < 70
+  far (0,1,2): (8,64,64) (10,48,48) (12,36,36) (13,34,34) (14,28,28) (16,26,26) (17,23,23) (18,22,22) (19,21,21) (20,20,20) (21,19,21) (21,21,19) (22,18,22) (22,22,18) (23,17,23) (23,23,17) (26,16,26) (26,26,16) (28,14,28) (28,28,14) (34,13,34) (34,34,13) (36,12,36) (36,36,12) (48,10,48) (48,48,10) (64,8,64) (64,64,8)
+  caps lacking strict coordinatewise descent:
+    (12,36,36) tie: 192 48 40 196 131 67 38 28 25
+    (13,32,36) no domination: 192 48 40 208 134 70 37 25 11
+    (13,32,38) no domination: 192 48 40 208 134 73 37 22 11
+    (13,32,40) no domination: 192 48 40 208 134 70 49 13 11
+    (13,34,34) tie: 192 48 40 196 131 98 28 25 7
+    (13,36,32) no domination: 192 48 40 200 134 70 37 25 19
+    (13,38,32) no domination: 192 48 40 200 134 81 37 19 14
+    (13,40,32) no domination: 192 48 40 200 134 70 41 21 19
+    (14,28,28) tie: 192 48 12 162 137 81 70 37 26
