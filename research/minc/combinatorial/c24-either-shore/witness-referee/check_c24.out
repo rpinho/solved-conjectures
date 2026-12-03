@@ -1,0 +1,18 @@
+left shore  : 11 rows x 10 cols, ports rows 0,1,2
+exterior    : 25 rows x 26 cols, ports cols 0,1,2
+exterior row masks: [224, 200, 148, 52, 74, 2096, 16394, 69888, 1792, 49664, 14336, 75776, 50176, 1082368, 66304, 8400896, 35782656, 917504, 25427968, 7340032, 38797312, 25690112, 17301505, 33947648, 6291457]
+left     pR - pC = 3 = 3(R-C) = 3
+exterior pR - pC = -3 = 3(R-C) = -3
+left port cofactors     a = [26, 28, 29]  a0 vs a1+a2: 26 57
+exterior port cofactors b = [28800, 6292, 4840]  b0 vs b1+b2: 28800 11132
+suppressed core 36x36 permanent = 1065336 = sum a_i b_i
+suppressed core row masks: [1792, 2240, 4144, 896, 524, 266, 161, 82, 69, 38, 25, 229376, 204800, 151552, 53248, 75776, 2146304, 16787456, 71565312, 1835008, 50855936, 14680064, 77594624, 51380224, 1108344832, 67895296, 8602517504, 36641439744, 939524096, 26038239232, 7516192768, 39728447488, 26306674688, 17716741120, 34762391552, 6442451968]
+full core 37x37 permanent = 1381872 = a0 b0 + 2(a1 b1 + a2 b2)
+suppressed core: simple cubic bipartite, |V|=72 |E|=108, edge connectivity = 3 (max-flow), no 1- or 2-edge cut (brute force): True
+(for reference: digon-subdivided core has edge connectivity 2)
+binary insertion multiplier = 2 exactly (checked k=0..4 and random sites)
+replacement: 12 insertions -> 27 x 26 construction (26 x 27 column-heavy), 26 internal cols, port cofactors [8192, 8192, 8192]
+left + replacement: 37x37 simple cubic, edge conn 3, perm = 679936 = 2^13 * 83
+compare with expanded board 1381872: replacement LOWER by 701936 (ratio 679936/1381872)
+deduction: 'both shores fail' forces a0 < a1+a2 and a0 >= a1+a2 -> impossible (verified)
+ALL CHECKS PASSED

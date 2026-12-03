@@ -1,0 +1,4 @@
+Order-36 core survived 5778 pairs of removed edges.
+Order 37: expanded permanent 1381872; left optimum 1383324; opposite replacement 679936.
+Balanced profiles verified for all 31 sizes from 2 through 32.
+Previous order-33 obstruction: replacing the opposite shore gives 196608 < 389392.

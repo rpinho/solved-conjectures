@@ -1,0 +1,26 @@
+order 1: 0 square representatives, 0 (X0,Y0) pairs, perms []
+order 2: 0 square representatives, 0 (X0,Y0) pairs, perms []
+order 3: 1 square representatives, 1 (X0,Y0) pairs, perms [6]
+order 4: 1 square representatives, 1 (X0,Y0) pairs, perms [9]
+order 5: 10 square representatives, 3 (X0,Y0) pairs, perms [12, 13]
+order 6: 148 square representatives, 9 (X0,Y0) pairs, perms [17, 18, 20, 36]
+order 7: 3152 square representatives, 28 (X0,Y0) pairs, perms [24, 25, 26, 27, 30, 31, 32, 54]
+order 8: 96367 square representatives, 87 (X0,Y0) pairs, perms [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 44, 45, 48, 49, 52, 72, 78, 81]
+n=2 2+1: 0 shores (0 with S-v double after reduction), 0 profiles; reduction gives 0; equal=True; connected-only reduction misses 0; connected shores == connected-graph reduction: True
+n=2 3-on-row: 0 values of P; connected-only misses 0
+n=3 2+1: 1 shores (0 with S-v double after reduction), 1 profiles; reduction gives 1; equal=True; connected-only reduction misses 0; connected shores == connected-graph reduction: True
+n=3 3-on-row: 1 values of P; connected-only misses 0
+n=4 2+1: 2 shores (1 with S-v double after reduction), 2 profiles; reduction gives 2; equal=True; connected-only reduction misses 0; connected shores == connected-graph reduction: True
+n=4 3-on-row: 1 values of P; connected-only misses 0
+n=5 2+1: 16 shores (6 with S-v double after reduction), 5 profiles; reduction gives 5; equal=True; connected-only reduction misses 0; connected shores == connected-graph reduction: True
+n=5 3-on-row: 2 values of P; connected-only misses 0
+n=6 2+1: 232 shores (84 with S-v double after reduction), 13 profiles; reduction gives 13; equal=True; connected-only reduction misses 1; connected shores == connected-graph reduction: True
+   need disconnected graphs, e.g. [(12, 24)]
+n=6 3-on-row: 4 values of P; connected-only misses 1
+n=7 2+1: 5052 shores (1900 with S-v double after reduction), 38 profiles; reduction gives 38; equal=True; connected-only reduction misses 2; connected shores == connected-graph reduction: True
+   need disconnected graphs, e.g. [(18, 36), (24, 36)]
+n=7 3-on-row: 8 values of P; connected-only misses 1
+n=8 2+1: 155047 shores (58680 with S-v double after reduction), 115 profiles; reduction gives 115; equal=True; connected-only reduction misses 7; connected shores == connected-graph reduction: True
+   need disconnected graphs, e.g. [(24, 48), (24, 54), (26, 52), (27, 54), (30, 48), (36, 54)]
+n=8 3-on-row: 18 values of P; connected-only misses 3
+ALL SETS EQUAL
