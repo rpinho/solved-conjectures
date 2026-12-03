@@ -1,0 +1,8 @@
+3 internal columns: (1, 3, 3, 3, 6), total 16
+4 internal columns: (1, 24, 24, 24, 114), total 187
+5 internal columns: (22, 420, 420, 420, 2800), total 4082
+23,688 exact integer boundary-weight sign comparisons
+order 12: 528 core edge-pair deletions, permanent 209, all six-edge competitors 212, binary shore replacement 173
+order 14: 741 core edge-pair deletions, permanent 418, all six-edge competitors 424, binary shore replacement 346
+order 16: 990 core edge-pair deletions, permanent 836, all six-edge competitors 848, binary shore replacement 692
+12 exact simple-exterior profiles across both boundary equality patterns
