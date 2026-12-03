@@ -11,6 +11,7 @@ The 1979 conjecture predicted only $O(p)$ distinct permanent values among all bi
 - [Lean Fourier path bound](../../lean/Conjectures/NemethSeberryShuRookPath.lean) and [weighted centered coefficient bound](../../lean/Conjectures/NemethSeberryShuWeightedCoefficient.lean) for the middle-density refinement by Cinna Davis and GPT-6.2 Astra
 - [Lean high-degree rook tail bound](../../lean/Conjectures/NemethSeberryShuGaussianTail.lean) for the same refinement, using Fourier phase averages and exponential moments
 - [Lean rook coefficient decomposition](../../lean/Conjectures/NemethSeberryShuCoreDecomposition.lean) for the middle-density refinement by Cinna Davis and GPT-6.2 Astra. It separates the pairing contribution from components that meet a vertex of degree at least three.
+- [Lean partition into degree-two paths](../../lean/Conjectures/NemethSeberryShuCorePaths.lean) identifies the paths of each rook core in the middle-density refinement by Cinna Davis and GPT-6.2 Astra.
 - [Lean reconstruction of numbered cycle orders](../../lean/Conjectures/NemethSeberryShuCoreCycleWords.lean) for the rook count in the middle-density refinement by Cinna Davis and GPT-6.2 Astra
 - [Literature check](../../docs/nemeth-seberry-shu-status-search.md)
 - [Finite sanity-check script](../../docs/nss/sanity_check.py)
