@@ -1,0 +1,38 @@
+order 8, margin 6, all 96 shards
+binary: 155 leaves, minimum 4738 at 90 leaves, 9 witnesses checked
+1 1 1 1 1 1 0 0
+1 1 1 1 1 0 1 0
+1 1 1 1 1 0 0 1
+1 1 1 0 0 1 1 1
+1 1 0 1 0 1 1 1
+1 0 1 0 1 1 1 1
+0 1 0 1 1 1 1 1
+0 0 1 1 1 1 1 1
+nonbinary: 34274265 leaves, minimum 4888 at 1 leaves, 1 witnesses checked
+2 1 1 1 1 0 0 0
+1 1 1 0 0 1 1 1
+1 1 0 1 0 1 1 1
+1 0 1 0 1 1 1 1
+1 0 0 1 1 1 1 1
+0 1 1 1 1 1 1 0
+0 1 1 1 1 1 0 1
+0 1 1 1 1 0 1 1
+order 8, margin 7, all 32 shards
+binary: 1 leaves, minimum 14833 at 1 leaves, 1 witnesses checked
+1 1 1 1 1 1 1 0
+1 1 1 1 1 1 0 1
+1 1 1 1 1 0 1 1
+1 1 1 1 0 1 1 1
+1 1 1 0 1 1 1 1
+1 1 0 1 1 1 1 1
+1 0 1 1 1 1 1 1
+0 1 1 1 1 1 1 1
+nonbinary: 139256 leaves, minimum 15186 at 1 leaves, 1 witnesses checked
+2 1 1 1 1 1 0 0
+1 1 1 1 1 0 1 1
+1 1 1 1 0 1 1 1
+1 1 1 0 1 1 1 1
+1 1 0 1 1 1 1 1
+1 0 1 1 1 1 1 1
+0 1 1 1 1 1 1 1
+0 1 1 1 1 1 1 1
