@@ -1,0 +1,17 @@
+sha256 of cap-3..cap-13 match profile-hashes.sha256
+table sizes: {3: 1, 4: 1, 5: 2, 6: 6, 7: 20, 8: 71, 9: 233, 10: 923, 11: 3623, 12: 13786, 13: 55763}
+constructions: 1647 explicit-graph profile identities verified by matching counts
+LP self-test: 300 random instances agree with brute-force vertex enumeration
+  n=3: ordered source profiles=1, direct replacement profiles(order 4)=5, minima=4
+  n=4: ordered source profiles=1, direct replacement profiles(order 5)=11, minima=4
+  n=5: ordered source profiles=4, direct replacement profiles(order 6)=30, minima=6
+  n=6: ordered source profiles=13, direct replacement profiles(order 7)=106, minima=16
+  n=7: ordered source profiles=47, direct replacement profiles(order 8)=385, minima=19
+  n=8: ordered source profiles=198, direct replacement profiles(order 9)=1362, minima=25
+  n=9: ordered source profiles=788, direct replacement profiles(order 10)=5353, minima=28
+  n=10: ordered source profiles=3352, direct replacement profiles(order 11)=21202, minima=57
+dominance prefilter: 40 sampled strictly-dominated sources all give empty region (n=12)
+[lifts only] m=11: 58644 ordered doubled sources, 57 option minima, 3359 not strictly dominated (checked), 2792 with a positive 'no-strict-replacement' region (6 of them have u itself as an option), min over regions of (w0-w1-w2)/(w0+w1+w2) = 0 [36 regions touch equality], violations=0  (13s)
+[lifts only] m=12: 245705 ordered doubled sources, 87 option minima, 10371 not strictly dominated (checked), 7776 with a positive 'no-strict-replacement' region (4 of them have u itself as an option), min over regions of (w0-w1-w2)/(w0+w1+w2) = 0 [32 regions touch equality], violations=0  (54s)
+[lifts + direct order-13] m=11: 58644 ordered doubled sources, 148 option minima, 195 not strictly dominated (checked), 72 with a positive 'no-strict-replacement' region (4 of them have u itself as an option), min over regions of (w0-w1-w2)/(w0+w1+w2) = 1/3 [0 regions touch equality], violations=0  (1s)
+RESULT: ALL IMPLICATIONS HOLD for m=11 and m=12

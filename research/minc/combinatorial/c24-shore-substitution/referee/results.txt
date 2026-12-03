@@ -1,0 +1,21 @@
+A: rowsums [3, 3, 3, 3, 3] colsums [3, 3, 3, 3, 3] simple True per(Ryser) 13 3-edge-conn True cap cofactors (4, 5, 4)
+   cofactors for each cap column [(4, 5, 4), (4, 4, 5), (4, 5, 4), (5, 4, 4), (4, 5, 4)]; each cap row [(4, 4, 5), (5, 4, 4), (4, 5, 4), (4, 4, 5), (5, 4, 4)]
+B: rowsums [3, 3, 3, 3, 3] colsums [3, 3, 3, 3, 3] simple True per(Ryser) 12 3-edge-conn True cap cofactors (4, 4, 4)
+   cofactors for each cap column [(4, 4, 4), (4, 4, 4), (4, 4, 4), (4, 4, 4), (4, 4, 4)]; each cap row [(4, 4, 4), (4, 4, 4), (4, 4, 4), (4, 4, 4), (4, 4, 4)]
+K32 cofactors (2, 2, 2)  absorbed (expanded) profile (2, 4, 4)  predicted (2, 4, 4)
+4x3 binary replacements: 256 cofactor vectors [(2, 4, 4), (3, 3, 3), (4, 2, 4), (4, 4, 2), (6, 6, 6)]
+   with distinct port endpoints only: [(3, 3, 3)]
+K32: weak descent at every grid w (via [(2, 4, 4)] ); no strict descent e.g. at w = (2, 1, 1) ; distinct-port-only replacements fail weak descent at w=(3,1,1): 15 > 14
+Part1: 40 random iterated balanced (B) substitutions into K32 incl. port rows and columns: profile scales exactly by 4^k
+Part1/2: B attached at every vertex of every 4x3 replacement with every port order (10752 cases): cofactors = 4*base exactly
+Part2: A substituted in K32 (each vertex, each port order) gives profiles [(8, 8, 10), (8, 9, 9), (8, 10, 8), (9, 8, 9), (9, 9, 8), (10, 8, 8)] ; expanded targets [(8, 16, 20), (8, 18, 18), (8, 20, 16), (9, 16, 18), (9, 18, 16), (10, 16, 16)] all dominate lifted replacement (8,16,16) coordinatewise with a strict coordinate
+Part2: 30 random iterated A/B substitutions: expanded target >= 4^k*(2,4,4), strict whenever A used
+  K32           | ext K23 t=(2, 2, 2) | n(G)=5 per(G)=12 | n(G')=6 per(G')=20 | replacement n=6 per=20 simple=True cubic=True 3ec=False G 3ec=True | equal
+  K32           | ext A^T t=(4, 5, 4) | n(G)=7 per(G)=26 | n(G')=8 per(G')=44 | replacement n=8 per=44 simple=True cubic=True 3ec=False G 3ec=True | equal
+  K32           | ext B^T t=(4, 4, 4) | n(G)=7 per(G)=24 | n(G')=8 per(G')=40 | replacement n=8 per=40 simple=True cubic=True 3ec=False G 3ec=True | equal
+  K32[A@port0]  | ext K23 t=(2, 2, 2) | n(G)=9 per(G)=52 | n(G')=10 per(G')=88 | replacement n=10 per=80 simple=True cubic=True 3ec=False G 3ec=True | strict
+  K32[A@port0]  | ext A^T t=(4, 5, 4) | n(G)=11 per(G)=113 | n(G')=12 per(G')=194 | replacement n=12 per=176 simple=True cubic=True 3ec=False G 3ec=True | strict
+  K32[A@port0]  | ext B^T t=(4, 4, 4) | n(G)=11 per(G)=104 | n(G')=12 per(G')=176 | replacement n=12 per=160 simple=True cubic=True 3ec=False G 3ec=True | strict
+  K32[A@col]    | ext K23 t=(2, 2, 2) | n(G)=9 per(G)=52 | n(G')=10 per(G')=88 | replacement n=10 per=80 simple=True cubic=True 3ec=False G 3ec=True | strict
+  K32[A@col]    | ext A^T t=(4, 5, 4) | n(G)=11 per(G)=113 | n(G')=12 per(G')=194 | replacement n=12 per=176 simple=True cubic=True 3ec=False G 3ec=True | strict
+  K32[A@col]    | ext B^T t=(4, 4, 4) | n(G)=11 per(G)=104 | n(G')=12 per(G')=176 | replacement n=12 per=160 simple=True cubic=True 3ec=False G 3ec=True | strict

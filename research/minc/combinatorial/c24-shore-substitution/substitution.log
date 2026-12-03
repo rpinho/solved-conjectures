@@ -1,0 +1,8 @@
+All 18 one-step unbalanced substitutions dominate the balanced comparator.
+Expanded order 10: (8, 9, 9), binary (8, 16, 16); permanent 88 > 80.
+Expanded order 14: (32, 40, 40), binary (32, 64, 64); permanent 384 > 320.
+Expanded order 18: (128, 178, 178), binary (128, 256, 256); permanent 1680 > 1280.
+Expanded order 22: (512, 792, 792), binary (512, 1024, 1024); permanent 7360 > 5120.
+Expanded order 26: (2048, 3524, 3524), binary (2048, 4096, 4096); permanent 32288 > 20480.
+Expanded order 30: (8192, 15680, 15680), binary (8192, 16384, 16384); permanent 141824 > 81920.
+Expanded order 34: (32768, 69768, 69768), binary (32768, 65536, 65536); permanent 623680 > 327680.
