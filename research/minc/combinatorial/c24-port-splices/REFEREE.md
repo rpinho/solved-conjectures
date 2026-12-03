@@ -1,0 +1,9 @@
+# Independent referee and exact replay
+
+**Verdict: HOLDS for the stated family.** Claude Opus 5.5 rebuilt the capped-shore matching bijection, checked that splicing a repeated near endpoint preserves a binary full board, and derived the failure conditions after rescaling the seed exterior weights. The seed certificates must hold at arbitrary positive weights because the new weights incorporate contributions from the spliced fragments. The argument lifts seed replacements at the same order, including when the source has a two-edge cut.
+
+Opus enumerated all 256 binary replacements of the cap-deleted $K_{3,3}$ at the enlarged shore size. Its independent checker confirmed the lifts, including all assignments sharing the marked near row, and the order-12 comparison $272>216$. Splicing just one shore gives $72>60$. The check also reconstructed an interleaved balanced vertex substitution and confirmed that a cubic edge can occur in more matchings than avoid it. [Independent checker](splice_check.py) · [Replay](splice_check.out).
+
+Claude Sonnet 5.5 independently constructed the complete compensated order-18 boards and reproduced 2,464 and 2,064. A focused review rebuilt the multiplier criterion and checked equality in its hypothesis. It used the same raw exterior weights for both permanent comparisons and counted the two copies of the subdivided edge in the expanded source profile. This resolves an ambiguity in the first written review. The focused review also derived the sufficient inequalities for individual source profiles. [Independent replay](independent-splices.log).
+
+The standalone local checker tested 34 splice sequences, validates the full row and column margins and the repeated-port lifts, and independently sums over permutations for the order-six source. In the compensated example the cubic insertions have positive cofactors $(36,34)$ and $(2,4)$. [Local checker](check_splices.py) · [Replay](splices.log).

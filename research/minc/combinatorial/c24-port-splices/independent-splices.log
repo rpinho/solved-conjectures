@@ -1,0 +1,13 @@
+big: perm 70 x,y (36, 34)
+K33: perm 6 x,y (2, 4)
+cube perm 9
+cube per-edge counts [3]
+left seed profile [2, 2, 2]
+left spliced profile [72, 68, 68]
+right seed profile [2, 2, 2]
+right spliced profile [4, 8, 8]
+base joined perm,order (1376, 17)
+expanded double (u=v weight 2) perm,order (2464, 18)
+cube profile [3, 3, 3]
+lifted right spliced profile [12, 12, 6]
+lifted binary board perm,order (2064, 18)

@@ -1,0 +1,43 @@
+== 0. H = K3,3, f = (r0,c0)
+  x=2 y=4
+== 1. seed profile (2, 2, 2)
+  task replacement profile (2, 4, 4)
+  all 256 seed replacements (4x3, coincident near rows allowed); profile multiset: {(2, 4, 4): 36, (3, 3, 3): 144, (4, 2, 4): 36, (4, 4, 2): 36, (6, 6, 6): 4}
+
+== 2. example: single splice (L only)
+  L profile s=(4, 8, 8)  R profile w=(2, 2, 2)
+  source permanent (with double) = 72;  (s0,2s1,2s2).w = 72
+  same double on old-cut edge p0-h: permanent 72
+  side L absorbs double: s=(4, 8, 8) w=(2, 2, 2); lifted replacement profiles {(4, 16, 16): 36, (6, 12, 12): 144, (8, 8, 16): 36, (8, 16, 8): 36, (12, 24, 24): 4}
+    strict 216, tie 36, of 256; best permanent 60 < 72? True  (near rows (0, 1, 2), rows [[0, 1], [0, 2], [1, 2], [0, 1, 2]], profile (6, 12, 12))
+    rho=1/2: s0 < rho(s1+s2)? True;  w0 >= (w1+w2)/rho? False  -> failure conditions violated, so a strict replacement must exist
+  side R absorbs double: s=(2, 2, 2) w=(4, 8, 8); replacement profiles {(2, 4, 4): 36, (3, 3, 3): 144, (4, 2, 4): 36, (4, 4, 2): 36, (6, 6, 6): 4}
+    strict 216, tie 36, of 256; best permanent 60 < 72? True  (near rows (0, 1, 2), rows [[0, 1], [0, 2], [1, 2], [0, 1, 2]], profile (3, 3, 3))
+    rho=1: s0 < rho(s1+s2)? True;  w0 >= (w1+w2)/rho? False  -> failure conditions violated, so a strict replacement must exist
+  task replacement lifted: profile (4, 16, 16), permanent 72 vs source 72 (TIE)
+
+== 2. example: double splice (both shores)
+  L profile s=(4, 8, 8)  R profile w=(4, 8, 8)
+  source permanent (with double) = 272;  (s0,2s1,2s2).w = 272
+  same double on old-cut edge p0-h: permanent 272
+  side L absorbs double: s=(4, 8, 8) w=(4, 8, 8); lifted replacement profiles {(4, 16, 16): 36, (6, 12, 12): 144, (8, 8, 16): 36, (8, 16, 8): 36, (12, 24, 24): 4}
+    strict 216, tie 36, of 256; best permanent 216 < 272? True  (near rows (0, 1, 2), rows [[0, 1], [0, 2], [1, 2], [0, 1, 2]], profile (6, 12, 12))
+    rho=1/2: s0 < rho(s1+s2)? True;  w0 >= (w1+w2)/rho? False  -> failure conditions violated, so a strict replacement must exist
+  side R absorbs double: s=(4, 8, 8) w=(4, 8, 8); lifted replacement profiles {(4, 16, 16): 36, (6, 12, 12): 144, (8, 8, 16): 36, (8, 16, 8): 36, (12, 24, 24): 4}
+    strict 216, tie 36, of 256; best permanent 216 < 272? True  (near rows (0, 1, 2), rows [[0, 1], [0, 2], [1, 2], [0, 1, 2]], profile (6, 12, 12))
+    rho=1/2: s0 < rho(s1+s2)? True;  w0 >= (w1+w2)/rho? False  -> failure conditions violated, so a strict replacement must exist
+  task replacement lifted: profile (4, 16, 16), permanent 272 vs source 272 (TIE)
+
+== 3. lifted board == seed replacement seen across the OLD cut
+  identical edge sets: True;  exterior across old cut has profile (4, 8, 8) = (x w0, y w1, y w2)
+
+== 4. coincident near endpoints at the spliced label
+  all seed replacements with label 0 sharing its near row lift with profile (x q0, y q1, y q2)
+
+== 5. x <= y is NOT automatic: an edge of a simple cubic bipartite graph with x > y
+  graph on 14+14 vertices, edge ('GP0', 'GRP0'): x=256, y=192, x>y: True
+
+== 6. balanced vertex substitution interleaved (K3,3 minus a row, profile (2,2,2))
+  s=(8, 16, 16), source perm 144; every lifted replacement profile scales by 2 and perm = q.w: True
+
+RESULT: ALL CHECKS PASSED

@@ -1,0 +1,9 @@
+order, coordinate multipliers, expanded permanent, binary permanent
+6 (1, 1, 1) 20 18
+12 (4, 16, 16) 272 216
+18 (16, 256, 256) 4160 3168
+24 (64, 4096, 4096) 65792 49536
+30 (256, 65536, 65536) 1049600 787968
+15 (32, 32, 32) 640 576
+18 (72, 136, 136) 2464 2064
+27 additional labeled splice sequences checked
