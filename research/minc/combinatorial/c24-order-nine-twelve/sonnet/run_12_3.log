@@ -1,0 +1,39 @@
+n 12 k 3 workers 8
+prefix jobs 481
+completed 48 of 481 prefix jobs
+completed 96 of 481 prefix jobs
+completed 144 of 481 prefix jobs
+completed 192 of 481 prefix jobs
+completed 240 of 481 prefix jobs
+completed 288 of 481 prefix jobs
+completed 336 of 481 prefix jobs
+completed 384 of 481 prefix jobs
+completed 432 of 481 prefix jobs
+completed 480 of 481 prefix jobs
+binary count 56349 minimum 113 Ryser 113
+1 1 1 0 0 0 0 0 0 0 0 0
+1 0 0 1 1 0 0 0 0 0 0 0
+1 0 0 0 0 1 1 0 0 0 0 0
+0 1 0 1 0 0 0 1 0 0 0 0
+0 1 0 0 0 1 0 0 1 0 0 0
+0 0 1 0 1 0 0 0 0 1 0 0
+0 0 1 0 0 0 0 1 0 0 1 0
+0 0 0 1 0 0 1 0 1 0 0 0
+0 0 0 0 1 0 0 1 0 0 0 1
+0 0 0 0 0 1 0 0 0 1 0 1
+0 0 0 0 0 0 1 0 0 0 1 1
+0 0 0 0 0 0 0 0 1 1 1 0
+nonbinary count 3155782 minimum 137 Ryser 137
+2 1 0 0 0 0 0 0 0 0 0 0
+1 0 1 1 0 0 0 0 0 0 0 0
+0 1 0 0 1 1 0 0 0 0 0 0
+0 1 0 0 0 0 1 1 0 0 0 0
+0 0 1 0 1 0 0 0 1 0 0 0
+0 0 1 0 0 0 0 0 0 1 1 0
+0 0 0 1 0 0 1 0 1 0 0 0
+0 0 0 1 0 0 0 0 0 1 0 1
+0 0 0 0 1 0 1 0 0 1 0 0
+0 0 0 0 0 1 0 1 1 0 0 0
+0 0 0 0 0 1 0 0 0 0 1 1
+0 0 0 0 0 0 0 1 0 0 1 1
+wall seconds 184.476

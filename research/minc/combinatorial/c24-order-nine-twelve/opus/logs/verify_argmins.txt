@@ -1,0 +1,5 @@
+VERIFY n=12 k=3 margins_ok=1 max_entry=1 ryser=113 permsum=113 permutations_visited=479001600
+VERIFY n=12 k=3 margins_ok=1 max_entry=2 ryser=137 permsum=137 permutations_visited=479001600
+VERIFY n=9 k=4 margins_ok=1 max_entry=1 ryser=440 permsum=440 permutations_visited=362880
+VERIFY n=9 k=4 margins_ok=1 max_entry=1 ryser=440 permsum=440 permutations_visited=362880
+VERIFY n=9 k=4 margins_ok=1 max_entry=2 ryser=472 permsum=472 permutations_visited=362880

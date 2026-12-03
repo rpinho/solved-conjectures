@@ -1,0 +1,65 @@
+n 1 k 1
+prefix jobs 1
+binary labeled 1 brute orbits 1 reduced 1 minima 1 1
+nonbinary labeled 0 brute orbits 0 reduced 0 minima absent absent
+n 1 k 2
+prefix jobs 1
+binary labeled 0 brute orbits 0 reduced 0 minima absent absent
+nonbinary labeled 1 brute orbits 1 reduced 1 minima 2 2
+n 1 k 3
+prefix jobs 1
+binary labeled 0 brute orbits 0 reduced 0 minima absent absent
+nonbinary labeled 1 brute orbits 1 reduced 1 minima 3 3
+n 1 k 4
+prefix jobs 1
+binary labeled 0 brute orbits 0 reduced 0 minima absent absent
+nonbinary labeled 1 brute orbits 1 reduced 1 minima 4 4
+n 2 k 1
+prefix jobs 1
+binary labeled 2 brute orbits 1 reduced 1 minima 1 1
+nonbinary labeled 0 brute orbits 0 reduced 0 minima absent absent
+n 2 k 2
+prefix jobs 2
+binary labeled 1 brute orbits 1 reduced 1 minima 2 2
+nonbinary labeled 2 brute orbits 1 reduced 1 minima 4 4
+n 2 k 3
+prefix jobs 2
+binary labeled 0 brute orbits 0 reduced 0 minima absent absent
+nonbinary labeled 4 brute orbits 2 reduced 2 minima 5 5
+n 2 k 4
+prefix jobs 3
+binary labeled 0 brute orbits 0 reduced 0 minima absent absent
+nonbinary labeled 5 brute orbits 3 reduced 3 minima 8 8
+n 3 k 1
+prefix jobs 1
+binary labeled 6 brute orbits 1 reduced 1 minima 1 1
+nonbinary labeled 0 brute orbits 0 reduced 0 minima absent absent
+n 3 k 2
+prefix jobs 4
+binary labeled 6 brute orbits 1 reduced 1 minima 2 2
+nonbinary labeled 15 brute orbits 2 reduced 2 minima 4 4
+n 3 k 3
+prefix jobs 7
+binary labeled 1 brute orbits 1 reduced 1 minima 6 6
+nonbinary labeled 54 brute orbits 4 reduced 4 minima 8 8
+n 3 k 4
+prefix jobs 15
+binary labeled 0 brute orbits 0 reduced 0 minima absent absent
+nonbinary labeled 120 brute orbits 9 reduced 9 minima 16 16
+n 4 k 1
+prefix jobs 1
+binary labeled 24 brute orbits 1 reduced 1 minima 1 1
+nonbinary labeled 0 brute orbits 0 reduced 0 minima absent absent
+n 4 k 2
+prefix jobs 7
+binary labeled 90 brute orbits 2 reduced 2 minima 2 2
+nonbinary labeled 192 brute orbits 3 reduced 3 minima 4 4
+n 4 k 3
+prefix jobs 24
+binary labeled 24 brute orbits 1 reduced 1 minima 9 9
+nonbinary labeled 1984 brute orbits 11 reduced 11 minima 10 10
+n 4 k 4
+prefix jobs 103
+binary labeled 1 brute orbits 1 reduced 1 minima 24 24
+nonbinary labeled 10146 brute orbits 42 reduced 42 minima 28 28
+wall seconds 0.0495739

@@ -1,0 +1,177 @@
+n=2 k=1 split=0/1 skiplast=0 histogram(perm -> labeled count) vs brute: OK
+n=2 k=1 split=0/1 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=2 k=1 split=0/1 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=2 k=1 split=1/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=2 k=1 split=1/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=2 k=1 split=1/4 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=2 k=1 0/1-only run histogram vs brute: OK
+BRUTE binary n=2 k=1 labeled=2 min=1
+BRUTE nonbinary n=2 k=1 labeled=0 min=-1
+ENUM n=2 k=1 CLASS binary count=1 labeled=2 min=1 nmin=1 max=1
+ENUM n=2 k=1 CLASS nonbinary count=0 labeled=0 min=NA nmin=0 max=NA
+n=2 k=2 split=0/1 skiplast=0 histogram(perm -> labeled count) vs brute: OK
+n=2 k=2 split=0/1 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=2 k=2 split=0/1 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=2 k=2 split=1/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=2 k=2 split=1/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=2 k=2 split=1/4 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=2 k=2 0/1-only run histogram vs brute: OK
+BRUTE binary n=2 k=2 labeled=1 min=2
+BRUTE nonbinary n=2 k=2 labeled=2 min=4
+ENUM n=2 k=2 CLASS binary count=1 labeled=1 min=2 nmin=1 max=2
+ENUM n=2 k=2 CLASS nonbinary count=1 labeled=2 min=4 nmin=1 max=4
+n=2 k=3 split=0/1 skiplast=0 histogram(perm -> labeled count) vs brute: OK
+n=2 k=3 split=0/1 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=2 k=3 split=0/1 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=2 k=3 split=1/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=2 k=3 split=1/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=2 k=3 split=1/4 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=2 k=3 0/1-only run histogram vs brute: OK
+BRUTE binary n=2 k=3 labeled=0 min=-1
+BRUTE nonbinary n=2 k=3 labeled=4 min=5
+ENUM n=2 k=3 CLASS binary count=0 labeled=0 min=NA nmin=0 max=NA
+ENUM n=2 k=3 CLASS nonbinary count=2 labeled=4 min=5 nmin=1 max=9
+n=3 k=1 split=0/1 skiplast=0 histogram(perm -> labeled count) vs brute: OK
+n=3 k=1 split=0/1 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=3 k=1 split=0/1 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=3 k=1 split=1/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=3 k=1 split=2/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=3 k=1 split=2/4 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=3 k=1 0/1-only run histogram vs brute: OK
+BRUTE binary n=3 k=1 labeled=6 min=1
+BRUTE nonbinary n=3 k=1 labeled=0 min=-1
+ENUM n=3 k=1 CLASS binary count=1 labeled=6 min=1 nmin=1 max=1
+ENUM n=3 k=1 CLASS nonbinary count=0 labeled=0 min=NA nmin=0 max=NA
+n=3 k=2 split=0/1 skiplast=0 histogram(perm -> labeled count) vs brute: OK
+n=3 k=2 split=0/1 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=3 k=2 split=0/1 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=3 k=2 split=1/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=3 k=2 split=2/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=3 k=2 split=2/4 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=3 k=2 0/1-only run histogram vs brute: OK
+BRUTE binary n=3 k=2 labeled=6 min=2
+BRUTE nonbinary n=3 k=2 labeled=15 min=4
+ENUM n=3 k=2 CLASS binary count=1 labeled=6 min=2 nmin=1 max=2
+ENUM n=3 k=2 CLASS nonbinary count=2 labeled=15 min=4 nmin=1 max=8
+n=3 k=3 split=0/1 skiplast=0 histogram(perm -> labeled count) vs brute: OK
+n=3 k=3 split=0/1 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=3 k=3 split=0/1 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=3 k=3 split=1/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=3 k=3 split=2/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=3 k=3 split=2/4 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=3 k=3 0/1-only run histogram vs brute: OK
+BRUTE binary n=3 k=3 labeled=1 min=6
+BRUTE nonbinary n=3 k=3 labeled=54 min=8
+ENUM n=3 k=3 CLASS binary count=1 labeled=1 min=6 nmin=1 max=6
+ENUM n=3 k=3 CLASS nonbinary count=4 labeled=54 min=8 nmin=1 max=27
+n=3 k=4 split=0/1 skiplast=0 histogram(perm -> labeled count) vs brute: OK
+n=3 k=4 split=0/1 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=3 k=4 split=0/1 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=3 k=4 split=1/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=3 k=4 split=2/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=3 k=4 split=2/4 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=3 k=4 0/1-only run histogram vs brute: OK
+BRUTE binary n=3 k=4 labeled=0 min=-1
+BRUTE nonbinary n=3 k=4 labeled=120 min=16
+ENUM n=3 k=4 CLASS binary count=0 labeled=0 min=NA nmin=0 max=NA
+ENUM n=3 k=4 CLASS nonbinary count=9 labeled=120 min=16 nmin=3 max=64
+n=4 k=1 split=0/1 skiplast=0 histogram(perm -> labeled count) vs brute: OK
+n=4 k=1 split=0/1 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=4 k=1 split=0/1 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=4 k=1 split=1/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=4 k=1 split=2/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=4 k=1 split=3/4 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=4 k=1 0/1-only run histogram vs brute: OK
+BRUTE binary n=4 k=1 labeled=24 min=1
+BRUTE nonbinary n=4 k=1 labeled=0 min=-1
+ENUM n=4 k=1 CLASS binary count=1 labeled=24 min=1 nmin=1 max=1
+ENUM n=4 k=1 CLASS nonbinary count=0 labeled=0 min=NA nmin=0 max=NA
+n=4 k=2 split=0/1 skiplast=0 histogram(perm -> labeled count) vs brute: OK
+n=4 k=2 split=0/1 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=4 k=2 split=0/1 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=4 k=2 split=1/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=4 k=2 split=2/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=4 k=2 split=3/4 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=4 k=2 0/1-only run histogram vs brute: OK
+BRUTE binary n=4 k=2 labeled=90 min=2
+BRUTE nonbinary n=4 k=2 labeled=192 min=4
+ENUM n=4 k=2 CLASS binary count=2 labeled=90 min=2 nmin=1 max=4
+ENUM n=4 k=2 CLASS nonbinary count=3 labeled=192 min=4 nmin=1 max=16
+n=4 k=3 split=0/1 skiplast=0 histogram(perm -> labeled count) vs brute: OK
+n=4 k=3 split=0/1 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=4 k=3 split=0/1 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=4 k=3 split=1/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=4 k=3 split=2/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=4 k=3 split=3/4 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=4 k=3 0/1-only run histogram vs brute: OK
+BRUTE binary n=4 k=3 labeled=24 min=9
+BRUTE nonbinary n=4 k=3 labeled=1984 min=10
+ENUM n=4 k=3 CLASS binary count=1 labeled=24 min=9 nmin=1 max=9
+ENUM n=4 k=3 CLASS nonbinary count=11 labeled=1984 min=10 nmin=1 max=81
+n=4 k=4 split=0/1 skiplast=0 histogram(perm -> labeled count) vs brute: OK
+n=4 k=4 split=0/1 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=4 k=4 split=0/1 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=4 k=4 split=1/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=4 k=4 split=2/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=4 k=4 split=3/4 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=4 k=4 0/1-only run histogram vs brute: OK
+BRUTE binary n=4 k=4 labeled=1 min=24
+BRUTE nonbinary n=4 k=4 labeled=10146 min=28
+ENUM n=4 k=4 CLASS binary count=1 labeled=1 min=24 nmin=1 max=24
+ENUM n=4 k=4 CLASS nonbinary count=42 labeled=10146 min=28 nmin=1 max=256
+n=5 k=2 split=0/1 skiplast=0 histogram(perm -> labeled count) vs brute: OK
+n=5 k=2 split=0/1 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=5 k=2 split=0/1 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=5 k=2 split=1/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=5 k=2 split=2/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=5 k=2 split=3/4 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=5 k=2 0/1-only run histogram vs brute: OK
+BRUTE binary n=5 k=2 labeled=2040 min=2
+BRUTE nonbinary n=5 k=2 labeled=4170 min=4
+ENUM n=5 k=2 CLASS binary count=2 labeled=2040 min=2 nmin=1 max=4
+ENUM n=5 k=2 CLASS nonbinary count=5 labeled=4170 min=4 nmin=1 max=32
+n=5 k=3 split=0/1 skiplast=0 histogram(perm -> labeled count) vs brute: OK
+n=5 k=3 split=0/1 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=5 k=3 split=0/1 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=5 k=3 split=1/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=5 k=3 split=2/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=5 k=3 split=3/4 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=5 k=3 0/1-only run histogram vs brute: OK
+BRUTE binary n=5 k=3 labeled=2040 min=12
+BRUTE nonbinary n=5 k=3 labeled=151000 min=15
+ENUM n=5 k=3 CLASS binary count=2 labeled=2040 min=12 nmin=1 max=13
+ENUM n=5 k=3 CLASS nonbinary count=29 labeled=151000 min=15 nmin=1 max=243
+n=5 k=4 split=0/1 skiplast=0 histogram(perm -> labeled count) vs brute: OK
+n=5 k=4 split=0/1 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=5 k=4 split=0/1 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=5 k=4 split=1/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=5 k=4 split=2/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=5 k=4 split=3/4 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=5 k=4 0/1-only run histogram vs brute: OK
+BRUTE binary n=5 k=4 labeled=120 min=44
+BRUTE nonbinary n=5 k=4 labeled=2224835 min=48
+ENUM n=5 k=4 CLASS binary count=1 labeled=120 min=44 nmin=1 max=44
+ENUM n=5 k=4 CLASS nonbinary count=263 labeled=2224835 min=48 nmin=3 max=1024
+n=6 k=2 split=0/1 skiplast=0 histogram(perm -> labeled count) vs brute: OK
+n=6 k=2 split=0/1 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=6 k=2 split=0/1 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=6 k=2 split=1/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=6 k=2 split=2/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=6 k=2 split=3/4 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=6 k=2 0/1-only run histogram vs brute: OK
+BRUTE binary n=6 k=2 labeled=67950 min=2
+BRUTE nonbinary n=6 k=2 labeled=134460 min=4
+ENUM n=6 k=2 CLASS binary count=4 labeled=67950 min=2 nmin=1 max=8
+ENUM n=6 k=2 CLASS nonbinary count=7 labeled=134460 min=4 nmin=1 max=64
+n=6 k=3 split=0/1 skiplast=0 histogram(perm -> labeled count) vs brute: OK
+n=6 k=3 split=0/1 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=6 k=3 split=0/1 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=6 k=3 split=1/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=6 k=3 split=2/3 skiplast=2 histogram(perm -> labeled count) vs brute: OK
+n=6 k=3 split=3/4 skiplast=1 histogram(perm -> labeled count) vs brute: OK
+n=6 k=3 0/1-only run histogram vs brute: OK
+BRUTE binary n=6 k=3 labeled=297200 min=17
+BRUTE nonbinary n=6 k=3 labeled=20636640 min=20
+ENUM n=6 k=3 CLASS binary count=7 labeled=297200 min=17 nmin=1 max=36
+ENUM n=6 k=3 CLASS nonbinary count=96 labeled=20636640 min=20 nmin=3 max=729
+OVERALL: ALL OK

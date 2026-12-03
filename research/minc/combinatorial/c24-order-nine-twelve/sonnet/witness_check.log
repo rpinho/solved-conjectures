@@ -1,0 +1,4 @@
+logs/run_9_4.log binary n 9 k 4 orbits 3529 claimed 440 glynn 440 sums_ok True class_ok True
+logs/run_9_4.log nonbinary n 9 k 4 orbits 30498791 claimed 472 glynn 472 sums_ok True class_ok True
+logs/run_12_3.log binary n 12 k 3 orbits 56349 claimed 113 glynn 113 sums_ok True class_ok True
+logs/run_12_3.log nonbinary n 12 k 3 orbits 3155782 claimed 137 glynn 137 sums_ok True class_ok True

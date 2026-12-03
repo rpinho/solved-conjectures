@@ -1,0 +1,4 @@
+result-9-4.txt: binary witness margin 4: reported 440, Ryser 440, permutation sum 440, all 9! permutations 440
+result-9-4.txt: nonbinary witness margin 4: reported 472, Ryser 472, permutation sum 472, all 9! permutations 472
+result-12-3.txt: binary witness margin 3: reported 113, Ryser 113, permutation sum 113
+result-12-3.txt: nonbinary witness margin 3: reported 137, Ryser 137, permutation sum 137

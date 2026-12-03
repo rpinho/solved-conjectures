@@ -1,0 +1,31 @@
+n 8 k 4 workers 8
+prefix jobs 14148
+completed 1414 of 14148 prefix jobs
+completed 2828 of 14148 prefix jobs
+completed 4242 of 14148 prefix jobs
+completed 5656 of 14148 prefix jobs
+completed 7070 of 14148 prefix jobs
+completed 8484 of 14148 prefix jobs
+completed 9898 of 14148 prefix jobs
+completed 11312 of 14148 prefix jobs
+completed 12726 of 14148 prefix jobs
+completed 14140 of 14148 prefix jobs
+binary count 194 minimum 248 Ryser 248
+1 1 1 1 0 0 0 0
+1 1 1 1 0 0 0 0
+1 1 0 0 1 1 0 0
+1 1 0 0 0 0 1 1
+0 0 1 0 1 1 1 0
+0 0 1 0 1 0 1 1
+0 0 0 1 1 1 0 1
+0 0 0 1 0 1 1 1
+nonbinary count 1012262 minimum 268 Ryser 268
+2 1 1 0 0 0 0 0
+1 0 0 1 1 1 0 0
+1 0 0 1 0 0 1 1
+0 1 1 1 1 0 0 0
+0 1 0 1 1 1 0 0
+0 1 0 0 1 0 1 1
+0 0 1 0 0 1 1 1
+0 0 1 0 0 1 1 1
+wall seconds 21.1315

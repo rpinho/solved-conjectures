@@ -1,0 +1,31 @@
+n 8 k 3 workers 4
+prefix jobs 443
+completed 44 of 443 prefix jobs
+completed 88 of 443 prefix jobs
+completed 132 of 443 prefix jobs
+completed 176 of 443 prefix jobs
+completed 220 of 443 prefix jobs
+completed 264 of 443 prefix jobs
+completed 308 of 443 prefix jobs
+completed 352 of 443 prefix jobs
+completed 396 of 443 prefix jobs
+completed 440 of 443 prefix jobs
+binary count 51 minimum 33 Ryser 33
+1 1 1 0 0 0 0 0
+1 0 0 1 1 0 0 0
+1 0 0 0 0 1 1 0
+0 1 0 1 0 1 0 0
+0 1 0 0 1 0 0 1
+0 0 1 0 1 0 1 0
+0 0 1 0 0 1 0 1
+0 0 0 1 0 0 1 1
+nonbinary count 1680 minimum 39 Ryser 39
+2 1 0 0 0 0 0 0
+1 0 1 1 0 0 0 0
+0 1 1 0 1 0 0 0
+0 1 0 0 0 1 1 0
+0 0 1 0 0 1 0 1
+0 0 0 1 1 0 0 1
+0 0 0 1 0 0 1 1
+0 0 0 0 1 1 1 0
+wall seconds 0.0134996
