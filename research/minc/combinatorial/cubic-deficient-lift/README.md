@@ -4,6 +4,8 @@ At order 14 and margin three, the minimum permanent over all nonnegative integer
 
 The order-14 certificate completes every edge-deleted matrix of permanent at most 141. Every cubic matrix with permanent at most 209 has an edge deletion of permanent at most 139. The smallest completion is 209. The enumeration starts from every order-ten edge-deleted matrix of permanent at most 43, then lifts the lists through cutoffs 58, 78, 105, 141, and 189. No lift from the final list has permanent at most 253. [Exact output and witnesses](lift-output.txt).
 
+The larger cutoff also certifies the cubic minimum 286 at order 15 and the exact edge-deleted minimum 254 at order 16. [Follow-up proof and replay](ORDER15.md).
+
 ## Cubic comparisons at higher orders
 
 The table compares binary witnesses to a lower bound on the nonbinary minimum and the exact binary circulant minimum. Every strict gap in the nonbinary column proves an order of strict integrality for Minc Conjecture 24. Every strict gap in the circulant column gives a witness for Problem 11. The binary witness values are upper bounds for the unrestricted minima. [Conjecture 24](https://yair-lavi.com/mincs-list/conjecture-24/index.html) · [Problem 11](https://yair-lavi.com/mincs-list/problem-11/index.html).

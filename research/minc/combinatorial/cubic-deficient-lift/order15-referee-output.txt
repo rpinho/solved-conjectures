@@ -1,0 +1,13 @@
+n=10 cutoff=44 classes=6866 v=40
+n=10 u=60 canonical_minimizers=6
+n=11 cutoff=59 classes=15944 v=54
+n=11 u=83 canonical_minimizers=3
+n=12 cutoff=79 classes=41783 v=74
+n=12 u=113 canonical_minimizers=2
+n=13 cutoff=106 classes=120115 v=100
+n=13 u=153 canonical_minimizers=1
+n=14 cutoff=142 classes=150054 v=137
+n=14 u=209 canonical_minimizers=2
+n=15 cutoff=190 classes=33689 v=187
+n=15 u=286 canonical_minimizers=1
+n=16 cutoff=254 classes=176 v=254

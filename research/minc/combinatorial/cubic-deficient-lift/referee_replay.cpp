@@ -20,42 +20,50 @@ struct M {
     Mat a;
     int at(int i, int j) const { return a[i * n + j]; }
 };
-static u64 perm(const M &m) {
-    int n = m.n;
-    vector<u64> dp(1u << n, 0), nd(1u << n, 0);
-    dp[0] = 1;
-    vector<unsigned> cur{0}, nxt;
-    vector<char> seen(1u << n, 0);
-    for (int i = 0; i < n; i++) {
-        nxt.clear();
-        for (unsigned s : cur) {
-            u64 v = dp[s];
-            dp[s] = 0;
-            if (!v)
-                continue;
-            for (int j = 0; j < n; j++) {
-                int e = m.at(i, j);
-                if (!e || (s >> j & 1))
+static u64 perm(const M &matrix) {
+    static vector<u64> current, next;
+    static vector<char> touched;
+    static vector<unsigned> active, following;
+    const unsigned states = 1u << matrix.n;
+    if (current.size() < states) {
+        current.resize(states);
+        next.resize(states);
+        touched.resize(states);
+    }
+    active.clear();
+    active.push_back(0);
+    current[0] = 1;
+    for (int row = 0; row < matrix.n; ++row) {
+        following.clear();
+        vector<pair<unsigned, int>> edges;
+        for (int col = 0; col < matrix.n; ++col) {
+            if (matrix.at(row, col))
+                edges.emplace_back(1u << col, matrix.at(row, col));
+        }
+        for (const unsigned used : active) {
+            const u64 count = current[used];
+            current[used] = 0;
+            for (const auto &[bit, multiplicity] : edges) {
+                if (used & bit)
                     continue;
-                unsigned t = s | (1u << j);
-                if (!seen[t]) {
-                    seen[t] = 1;
-                    nxt.push_back(t);
-                    nd[t] = 0;
+                const unsigned mask = used | bit;
+                if (!touched[mask]) {
+                    touched[mask] = 1;
+                    next[mask] = 0;
+                    following.push_back(mask);
                 }
-                nd[t] += v * e;
+                next[mask] += count * multiplicity;
             }
         }
-        for (unsigned t : nxt) {
-            seen[t] = 0;
-            dp[t] = nd[t];
+        for (const unsigned mask : following) {
+            touched[mask] = 0;
+            current[mask] = next[mask];
         }
-        cur.swap(nxt);
+        active.swap(following);
     }
-    u64 r = 0;
-    for (unsigned s : cur)
-        r += dp[s];
-    return r;
+    const u64 result = current[states - 1];
+    current[states - 1] = 0;
+    return result;
 }
 struct Canon {
     int n;
