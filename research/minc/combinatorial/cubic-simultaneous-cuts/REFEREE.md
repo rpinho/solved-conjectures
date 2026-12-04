@@ -1,0 +1,9 @@
+# Independent review
+
+**HOLDS** for the structural cutoff and the strict one-double comparisons at orders 56–62.
+
+Claude Opus independently rebuilt the labeled expansion and the two-mark identity, including parallel labels and shared endpoints. Its separate replay enumerates the actual labeled core matchings and checks the identities on 600 seeded cubic multigraphs. Claude Sonnet independently rebuilt both row replacements, the six exceptional profile comparisons and the three-double obstruction. The suppression argument uses only distinct inserted labels on surviving vertices. The previously refereed cut-lifting argument applies once two-pair shores and larger shores have been excluded.
+
+The strongest objection was whether the imported lower bounds cover repeated entries and whether the six profiles exhaust the finite exceptions. Voorhoeve's Section 2 defines the auxiliary classes over nonnegative integers, and Lemmas 1 and 2 apply to those classes. In the large-shore estimate the proof uses the minimum of the two nonnegative coefficients, so no product of signed lower bounds is needed. The inverse and direct censuses agree on every exceptional profile through order nine. The seed bounds come from the linked exact censuses. The strict structural cutoff covers the zero slack in the order-three shore and three-double comparisons. [Voorhoeve, Section 2](https://ir.cwi.nl/pub/6832/6832D.pdf#page=2) · [Prior cut-lifting review](https://github.com/rpinho/solved-conjectures/blob/88631d86b6af80c0bf594f95d11438358d372d10/research/minc/combinatorial/cubic-two-pair-cut/REFEREE.md).
+
+Controls cover 7,266 marked expansions, 120 row replacements, both shore enumerations and all seven witness recounts. The two counters agree on every witness. These comparisons leave binary attainment and the exact cubic minima open at the seven listed orders.
