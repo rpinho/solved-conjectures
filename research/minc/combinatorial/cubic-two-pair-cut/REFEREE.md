@@ -1,0 +1,7 @@
+# Independent referee
+
+**HOLDS.** Claude Opus 5.5 independently rebuilt the switch from the graph description. It counted the original shore by the two possible crossing patterns, recounted the replacement by row expansion, and checked the parallel-copy case and the strict gap. It also reconstructed the order-three fallback, the exact three-double threshold and the lifting of cuts through parallel inserted edges.
+
+The referee flagged the need to enumerate multigraph shores, including shores with repeated entries. The deficient-row checker does so, by splitting multisets of labeled occurrences. The exact replay found only the two claimed exceptions through order nine. A separate direct enumeration covered orders three through nine and independently reproduced the deficient and marked-minor profiles. At order two there are three possible marked matrices, determined by their first entry $0,1,2$, and only the middle one is below the census cutoff. A local control replayed the two-pair switch on 112 exact configurations, 53 with a marked parallel edge.
+
+The final proof uses the referee's simplification for all shore orders from ten. Completing a shore gives a normalized coefficient of at least $5v(s)(3/4)^s/4$, so the verified order-ten deficient seed suffices. The proof needs a witness strictly below the cutoff because the three-double lower bound can only exclude that case under strict inequality. It gives a structural characterization and leaves binary attainment and the exact minima at orders 59–64 open.
