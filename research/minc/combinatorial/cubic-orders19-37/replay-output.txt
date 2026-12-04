@@ -1,0 +1,102 @@
+Cutoff 479, order cutoff records minimum
+10 47 22587 40
+11 63 85301 54
+12 84 402398 74
+13 112 1495605 100
+14 150 5251056 137
+15 201 16956447 187
+16 269 45545709 254
+17 359 43962510 340
+18 479 8490219 467
+order-18 467 36
+order-18 468 2479
+order-18 469 909
+order-18 470 10355
+order-18 471 8910
+order-18 472 81723
+order-18 473 46266
+order-18 474 295944
+order-18 475 209572
+order-18 476 1243246
+order-18 477 761673
+order-18 478 3501351
+order-18 479 2327755
+augmentation-18 628 9
+augmentation-18 634 21
+augmentation-18 635 297
+augmentation-18 636 1785
+augmentation-18 637 2232
+augmentation-18 638 15547
+augmentation-18 639 13059
+order-19 628 27
+order-19 634 63
+order-19 635 891
+order-19 636 5355
+order-19 637 6696
+order-19 638 46641
+order-19 639 39177
+cubic order-19 coverage cutoff 959
+order-19 coverage cutoff 639
+order-20 coverage cutoff 853
+cubic order-19 least completion 960
+order-20 least augmentation 858
+98850 order-19 parents verified
+least cubic order-19 completion 960
+least order-20 augmentation 858
+
+Cutoff 477, order cutoff records minimum
+10 47 22587 40
+11 63 85301 54
+12 84 402398 74
+13 112 1495605 100
+14 150 5251056 137
+15 200 14365716 187
+16 267 22558076 254
+17 357 18292762 340
+18 477 2659291 467
+order-18 467 36
+order-18 468 2476
+order-18 469 909
+order-18 470 10349
+order-18 471 8910
+order-18 472 81546
+order-18 473 46255
+order-18 474 295811
+order-18 475 209545
+order-18 476 1241816
+order-18 477 761638
+augmentation-18 628 9
+augmentation-18 634 15
+augmentation-18 635 258
+augmentation-18 636 1287
+augmentation-18 637 1551
+order-19 628 27
+order-19 634 45
+order-19 635 774
+order-19 636 3861
+order-19 637 4653
+cubic order-19 coverage cutoff 956
+order-19 coverage cutoff 637
+order-20 coverage cutoff 850
+cubic order-19 least completion 960
+order-20 least augmentation 859
+
+20 854 1281
+21 1139 1709
+22 1519 2279
+23 2026 3039
+24 2702 4053
+25 3603 5405
+26 4804 7206
+27 6406 9609
+28 8542 12813
+29 11390 17085
+30 15187 22781
+31 20250 30375
+32 27000 40500
+33 36000 54000
+34 48000 72000
+35 64000 96000
+36 85334 128001
+order-37 double lower bound 213335
+order-37 triple lower bound 384003

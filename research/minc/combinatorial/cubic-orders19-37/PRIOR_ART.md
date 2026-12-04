@@ -1,0 +1,5 @@
+# Sources and scope
+
+[Minc Conjecture 24 on Yair Lavi's list](https://yair-lavi.com/mincs-list/conjecture-24/index.html) asks whether a binary matrix attains the minimum permanent of nonnegative integer matrices with prescribed order and common row and column sum. The list gives strict integrality for orders through seven and for order eight at margin three.
+
+[Voorhoeve](https://ir.cwi.nl/pub/6832/6832D.pdf) gives the cubic recurrence used here. [Schrijver](https://homepages.cwi.nl/~lex/files/countpms2.pdf) proves the asymptotically optimal exponential rate for nonnegative integer matrices, and [Wanless](https://users.monash.edu.au/~iwanless/papers/Schrijminper.journalvers.pdf) establishes the same rate for binary matrices. The catalogue, its references, arXiv and public research searches, and the upstream [Minc coordination issue](https://github.com/1337isnot1337/solved-conjectures/issues/139) yielded no exact cubic order-19 minimum or strict cubic order-37 comparison. The [preceding certificate](../cubic-order36/README.md) gave the order-19 interval from 947 through 960 and the order-20 deficient interval from 842 through 866.
