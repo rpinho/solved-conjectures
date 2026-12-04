@@ -1,0 +1,25 @@
+# Cubic permanent minima from edge-deleted matrices
+
+Write $u(n)$ for the smallest permanent of a nonnegative integer order-$`n`$ matrix with all margins three. Write $V_n$ for the matrices with one deficient row and one deficient column, each of sum two, and all other margins three. These are exactly the matrices obtained by decrementing one occupied entry of a cubic matrix. Write $v(n)$ for their smallest permanent. These are Voorhoeve's two classes. His lemmas give $u(n)\ge\lceil 3v(n)/2\rceil$ and $v(n)\ge\lceil 4v(n-1)/3\rceil$. [Voorhoeve, §§2–3](https://ir.cwi.nl/pub/6832/6832D.pdf).
+
+## Inverting the deficient-row reduction
+
+Suppose $T<u(n-1)$ and $T<2v(n-1)$. Every matrix $A$ in $V_n$ with permanent at most $T$ can be reached from a matrix $D$ in $V_{n-1}$ with permanent at most $\lfloor 3T/4\rfloor$.
+
+Expand $A$ along its deficient row. A single entry of two gives twice a permanent in either $V_{n-1}$ or the cubic class, which exceeds the cutoff. Thus the row contains ones in distinct columns. Deleting the row and merging those columns preserves the permanent by linearity in the merged column. If one of the columns was deficient, the merged matrix is cubic, again exceeding the cutoff. Otherwise the merged column has sum four. Each decrement of one of its four copies creates a matrix in $V_{n-1}$. Across these four decrements each matching of the merged matrix survives three times. At least one decrement therefore gives the stated bound.
+
+Conversely, start from a small matrix in $V_{n-1}$, add one at the intersection of its deficient row and any regular column, and split the four copies in that column into two groups of two. Add one new row with ones in the two split columns. The new row has sum two and the split columns regain sum three. The original deficient column stays deficient. Each choice gives a valid candidate. Expansion along the new row shows that every split has the same permanent as the augmented smaller matrix. Its permanent is the seed permanent plus a complementary minor. The implementation gets all such minors for a seed from one subset dynamic program.
+
+At each step the cutoff is the smaller of $\lfloor(4T+3)/3\rfloor$, where $T$ was the previous cutoff, and $\lceil 3v(n-1)/2\rceil-1$. This ensures that an available seed covers every low matrix and excludes the two other reductions. A nonempty list gives the exact $v(n)$. An empty list raises the proved lower bound to one past the cutoff.
+
+## Certifying the cubic minimum
+
+Take any cubic matrix with permanent $P$. Mark the three copies in one row and delete each copy in turn. The three permanents sum to $2P$, as each matching avoids two of the copies. Thus one decrement has permanent at most $\lfloor 2P/3\rfloor$. Conversely, a deficient board is completed by incrementing the intersection of its deficient row and column. If the smallest completed permanent in a complete list through cutoff $T$ is $P_0$ and $\lfloor 2P_0/3\rfloor\le T$, then any cubic matrix of permanent at most $P_0$ occurs among the completions. This proves $u(n)=P_0$.
+
+## Applying the new lower bound
+
+In a nonbinary cubic matrix a triple is isolated and contributes a factor of three. For a double, remove its two endpoints and join their remaining neighbors by one marked copy of an edge. The smaller graph is cubic. A matching containing the marked copy lifts once and a matching avoiding it lifts twice, so the permanent is at least $u(n-1)+v(n-1)\ge\lceil 5v(n-1)/2\rceil$. This argument treats parallel copies individually. A binary witness below this lower bound certifies that every unrestricted minimizer at the stated order is binary. [Earlier use of the bound](https://github.com/1337isnot1337/solved-conjectures/issues/139#issuecomment-7398532493).
+
+For the circulant comparison, translating a support permutes the columns, so the exact enumeration covers all supports containing zero. If the two other shifts have a common divisor with the order, congruence classes split the matrix into identical blocks. In the coprime case, the permanent is the sum of the absolute coefficients of the determinant of $I+yP^a+zP^b$, by De Poi, Mezzetti, Michałek, Miró-Roig and Nevo. The verifier computes those coefficients from the traces of powers of $yP^a+zP^b$ by Newton's identities. A term $y^iz^j$ in the trace of its $(i+j)$-th power has coefficient $n\binom{i+j}{i}$ when $n\mid ai+bj$, and zero otherwise. An independent subset count scans every support directly. [Coefficient theorem, Theorem 2.3](https://arxiv.org/abs/1808.08387).
+
+Eades, Praeger and Seberry tabulated the particular support with shifts zero, one and four. Their value $4{,}097$ at order 23 agrees with the minimum here. At order 24 their support gives $5{,}697$. The support with shifts zero, one and five gives the minimum $5{,}508$. Lavi's cubic table gives a witness of $213$ and a circulant minimum of $229$ at order 14. [Eades, Praeger and Seberry, Theorem 3.3](https://documents.uow.edu.au/~jennie/WEBPDF/092_1983.pdf) · [Lavi's Problem 11](https://yair-lavi.com/mincs-list/problem-11/index.html).

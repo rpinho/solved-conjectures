@@ -1,0 +1,14 @@
+n=5 T=8 rec=8 brute=8 missing=0 extra=0
+n=6 T=11 rec=2 brute=2 missing=0 extra=0
+n=10 cutoff=43 classes=2845 v=40
+n=10 u=60 canonical_minimizers=6
+n=11 cutoff=58 classes=11386 v=54
+n=11 u=83 canonical_minimizers=3
+n=12 cutoff=78 classes=28068 v=74
+n=12 u=113 canonical_minimizers=2
+n=13 cutoff=105 classes=44265 v=100
+n=13 u=153 canonical_minimizers=1
+n=14 cutoff=141 classes=36372 v=137
+n=14 u=209 canonical_minimizers=2
+n=15 cutoff=189 classes=3985 v=187
+n=16 v>=254
