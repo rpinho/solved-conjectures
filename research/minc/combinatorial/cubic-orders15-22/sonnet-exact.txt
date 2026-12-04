@@ -1,0 +1,8 @@
+15 witness_perm=288 circ_min=304 rows[3,3] cols[3,3] BEATER
+16 witness_perm=392 circ_min=417 rows[3,3] cols[3,3] BEATER
+17 witness_perm=527 circ_min=581 rows[3,3] cols[3,3] BEATER
+18 witness_perm=714 circ_min=809 rows[3,3] cols[3,3] BEATER
+19 witness_perm=967 circ_min=1105 rows[3,3] cols[3,3] BEATER
+20 witness_perm=1308 circ_min=1537 rows[3,3] cols[3,3] BEATER
+21 witness_perm=1768 circ_min=2064 rows[3,3] cols[3,3] BEATER
+22 witness_perm=2406 circ_min=2953 rows[3,3] cols[3,3] BEATER
