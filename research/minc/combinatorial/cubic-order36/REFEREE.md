@@ -1,0 +1,7 @@
+# Independent review
+
+Claude Opus independently rebuilt the deficient-row expansion and inverse cases, including coincident row endpoints of distinct labeled copies. It derived the cutoff chain from order 20 to order ten, justified the marked-row cofactor test, and reproduced the rounded repetition bound at order 36. The review treated the computation as a condition of the conclusion. Its closing caveat misstated the endpoint once. The detailed arithmetic correctly gives 157,528 from excluding permanents through 840, which is sufficient against 157,333. The implemented cutoff also checks permanent 841 at the same order-18 threshold.
+
+The strongest objection is mandatory coverage of all low-permanent deficient boards at every intermediate order. In particular, merging transpose representatives would require lifting both orientations, and an over-coarse identifier for distinct boards could create a false exclusion. The lift keeps the two marked labels fixed, distinguishes orientation, and merges only equal labeled board encodings. The search can retain multiple representatives per orbit. The original direct order-ten search and its exact seed file were independently checked in the previous certificate and the direct search produced the same file on this run.
+
+The order-36 witness was checked by exact half-matching joins in C++ and separately in Python. The independent Python terminal replay uses a half-matching join to verify order-19 permanent and cofactor values computed by the terminal C++ forward subset count.

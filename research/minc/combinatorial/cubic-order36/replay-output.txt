@@ -1,0 +1,17 @@
+10 46 20697 40
+11 62 76128 54
+12 83 252361 74
+13 111 903638 100
+14 148 2922219 137
+15 198 7548040 187
+16 265 9786375 254
+17 354 4325246 340
+18 472 103481 467
+order 11, matching orbit sets of size 58954
+order 18, matching orbit sets of size 13313
+15 order-19 parents verified
+least cubic order-19 completion 972
+least order-20 augmentation 866
+order-20 binary witness 866
+36 157333
+19 960
