@@ -1,0 +1,3 @@
+circulant 33 105166 0 1 5
+circulant 34 140425 0 1 10
+circulant 35 193849 0 1 15
