@@ -1,0 +1,9 @@
+# Independent review of the cubic cutoff certificate
+
+Claude Opus independently reconstructed the reduction from the row expansion and an exact weighted identity between a deficient matrix and smaller deficient matrices. Its argument supplies four inverse operations and proves that every candidate at cutoff $T$ has an inverse seed through $\lfloor3T/4\rfloor$. It also rebuilt the marked-copy matching count and integer recurrences used to bound nonbinary cubic boards.
+
+The principal completeness risk is discarding an equality at a cutoff. In particular, merging a regular column and the deficient column can leave a cubic matrix of order ten with permanent exactly 60. The order-11 list through 60 must include its inverse splits. The reference implementation found 36 such orbits. The primary enumerator explicitly implements the split into columns of one and two copies. At order 12 the cutoff 81 can meet the lower bound from $v(11)=54$ as well, so both implementations allow the cubic-merge case and test it. The reference enumeration found zero instances at order 12.
+
+The two implementations preserve the sides of the bipartition when they remove duplicates. The primary enumeration starts from an exhaustive row recursion at order ten. The independent replay starts from $[2]$ at order one, uses all four inverse operations whenever the lower bounds allow them, and tests every inverse case against exact matching counts. Brute-force enumeration through order five checks the independent replay's coverage.
+
+The completed order-one replay reached all 17 levels in 43 min 38 s and agreed on both minima. It retained 687 distinct side-preserving classes through 345 at order 17, nine of them minimizing. The order-ten replay retained 4,201 labeled representatives after its separate deduplication. [Independent output](independent-output.txt) · [Primary output](lift-output.txt).
