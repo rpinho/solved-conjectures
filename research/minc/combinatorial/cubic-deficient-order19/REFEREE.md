@@ -1,0 +1,11 @@
+# Independent review
+
+Claude Sonnet 5.5 and Claude Opus 5.5 each derived the deficient-row merge identity, the four inverse cases and the cutoff chain from the margin definitions. Both independently obtained 470 as the sufficient order-18 cutoff for excluding order-19 values through 627. Both also derived a cofactor recurrence for testing all regular-column augmentations of a seed. Sonnet supplied the [independent inverse implementation](referee_replay.py). Its Ryser replay counted 628 on each split of the earlier attaining augmented column.
+
+The strongest objection is census completeness. A lower bound would fail if the inverse lift missed a split with repeated row endpoints, used a strict cutoff, discarded nonbinary seeds, or identified transposes without checking both orientations. The implementations distinguish the deficient lines and both sides, include parallel copies, retain the cutoff boundary, and deduplicate only identical serializations after relabeling. Such a serialization can retain more than one record from an orbit. The programs use the preceding deficient minima to exclude doubled deficient-row moves and include the cubic-completion move whenever that branch can fall inside the cutoff.
+
+The [order-one replay](referee-seed-check.log) checks the base of the main induction by comparing 12,459 order-ten orbits and their permanent values to the independent direct enumeration. The [first-lift comparison](direct-vs-lift-11.log) checks the entire order-11 orbit set and values against a direct census, with exact agreement on 58,954 orbits. The full certificate still depends on the subsequent lift and the complete terminal cofactor scan.
+
+The expanded order-18 list and the earlier complete cutoff-468 list agree on all 2,168 orbits through that cutoff. The enlarged cutoff gives additional normalized representatives from some of these orbits. A forward subset count independently checked all 13,616 records through 470 and every regular-column augmentation. The minimum augmentation is 628, and a fresh Ryser count checks the reconstructed order-19 witness.
+
+The Opus reference tested eight records from each permanent layer and the attaining seed, for 33 records in total. It recovered the 628 minimum on this [sample](opus-sample-check.log) and independently recounted all three splits of its attaining column by Ryser's formula.
