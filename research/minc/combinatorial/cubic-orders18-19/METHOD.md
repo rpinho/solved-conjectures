@@ -18,22 +18,26 @@ The ascending cutoffs are 45, 61, 82, 110, 147, 196, 262, 350, 467 for the first
 
 For a cubic matrix A with permanent at most 703, the three deletions from any chosen row sum to twice its permanent. Some deletion has permanent at most 468. Completing every order-18 deficient board through 468 therefore checks every candidate below 704 up to relabeling. A binary cubic witness of permanent 704 was independently counted by Ryser's formula.
 
-For a V₁₉ candidate through 625, the preceding deficient minimum 467 excludes a double in the deficient row, and the cubic lower bound of 701 excludes a merge involving the deficient column. In the four-copy case, some deletion gives a V₁₈ seed through floor(3 × 625 / 4) = 468. Evaluate each regular-column augmentation on each final V₁₈ record. This covers all residuals that could lift through 625. Any augmentation within that cutoff is attainable at order 19 by a two-pair split of its augmented column. If all augmentations exceed 625, the order-19 list through 625 is empty.
+For a V₁₉ candidate through 625, the preceding deficient minimum 467 excludes a double in the deficient row, and the cubic lower bound of 701 excludes a merge involving the deficient column. In the four-copy case, some deletion gives a V₁₈ seed through floor(3 × 625 / 4) = 468. Evaluate each regular-column augmentation on each final V₁₈ record. This covers all residuals that could lift through 625. Any augmentation within that cutoff is attainable at order 19 by a two-pair split of its augmented column. The least augmentation is 628. This excludes every order-19 deficient board through 625 and gives a witness at 628 by splitting the attaining augmented column.
 
-Voorhoeve's deletion argument gives u(n) ≥ ceil(3v(n)/2) and v(n+1) ≥ ceil(4v(n)/3). A double edge in an order-35 cubic matrix can be suppressed to a marked edge in a cubic order-34 core. Matchings using the marked copy lift once, while matchings avoiding it lift twice. The order-35 permanent is therefore at least u(34)+v(34). A triple is an isolated component and gives at least 3u(34). If v(19) ≥ 625, iteration gives v(34) ≥ 46,863 and the smaller of the two nonbinary bounds is 117,158. The independently checked binary witness has permanent 117,031.
+Voorhoeve's deletion argument gives u(n) ≥ ceil(3v(n)/2) and v(n+1) ≥ ceil(4v(n)/3). A double edge in an order-35 cubic matrix can be suppressed to a marked edge in a cubic order-34 core. Matchings using the marked copy lift once, while matchings avoiding it lift twice. The order-35 permanent is therefore at least u(34)+v(34). A triple is an isolated component and gives at least 3u(34). Starting with v(19) ≥ 626 gives v(34) ≥ 46,948 and u(34) ≥ 70,422. The double and triple cases give lower bounds 117,370 and 211,266, respectively. The independently checked binary witness has permanent 117,031.
 
 ## Replay
 
-Compile with a C17 compiler, a C++17 compiler and Python 3. From this directory run:
+Compile with a C17 compiler, a C++20 compiler and Python 3. From this directory run:
 
 ```sh
-work=$(mktemp -d)
-cc -std=c17 -O3 -Wall -Wextra -Werror ../cubic-order34/low_deficient.c -o "$work/base"
-c++ -std=c++17 -O3 -Wall -Wextra -Werror packed_lift.cpp -o "$work/lift"
-"$work/base" 10 3 45 > "$work/seed.txt"
-"$work/lift" "$work/seed.txt" 468 18 > "$work/lift.txt"
-python3 check_final.py "$work/lift.txt" > "$work/final.txt"
+minc_tmp=$(mktemp -d)
+cc -std=c17 -O3 -Wall -Wextra -Werror ../cubic-order34/low_deficient.c -o "$minc_tmp/base"
+c++ -std=c++17 -O3 -Wall -Wextra -Werror packed_lift.cpp -o "$minc_tmp/lift"
+c++ -std=c++17 -O3 -Wall -Wextra -Werror grouped_lift.cpp -o "$minc_tmp/grouped"
+c++ -std=c++20 -O3 -Wall -Wextra -Werror check_cofactors.cpp -o "$minc_tmp/cofactors"
+"$minc_tmp/base" 10 3 45 > "$minc_tmp/seed.txt"
+"$minc_tmp/lift" "$minc_tmp/seed.txt" 468 18 > "$minc_tmp/lift.txt"
+"$minc_tmp/grouped" "$minc_tmp/seed.txt" 468 18 > "$minc_tmp/grouped.txt"
+"$minc_tmp/cofactors" "$minc_tmp/lift.txt"
+python3 check_final.py "$minc_tmp/lift.txt" > "$minc_tmp/final.txt"
 python3 check_binary_witness.py order35.txt
 ```
 
-The final Python checker recounts the retained boards and all marked-row cofactors by an independent matching recursion. Its regular-column minimum can be lifted by splitting the augmented column into two pairs. The binary witness checker uses adaptive sparsest-row branching and exact integer arithmetic.
+The grouped program uses the sufficient criterion that also covers a deletion of an attaining cubic matrix and prints an upper bound of 704. The packed program tests the cutoff needed to exclude smaller values and certifies 704 as exact. The forward cofactor checker propagates counts of partial matchings by their occupied column sets, keeping parallel copies distinct. The final Python checker recounts the retained boards and all marked-row cofactors by an independent matching recursion. Its regular-column minimum can be lifted by splitting the augmented column into two pairs. The binary witness checker uses adaptive sparsest-row branching and exact integer arithmetic.

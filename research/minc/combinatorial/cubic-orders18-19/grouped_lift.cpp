@@ -1,0 +1,321 @@
+#include <algorithm>
+#include <array>
+#include <cstdint>
+#include <fstream>
+#include <iostream>
+#include <numeric>
+#include <stdexcept>
+#include <string>
+#include <unordered_map>
+#include <vector>
+
+using Board = std::string;
+using Count = std::uint64_t;
+using Mask = std::uint32_t;
+using Boards = std::unordered_map<Board, Count>;
+
+class Permanent {
+public:
+    Count operator()(const Board& board, int order) {
+        n = order;
+        ++stamp;
+        for (int i = 0; i < n; ++i) {
+            supports[i] = 0;
+            for (int j = 0; j < n; ++j) {
+                if (board[i * n + j] != '0') supports[i] |= Mask{1} << j;
+            }
+            rows[i] = i;
+        }
+        std::sort(rows.begin(), rows.begin() + n, [&](int lhs, int rhs) {
+            return __builtin_popcount(supports[lhs]) < __builtin_popcount(supports[rhs]);
+        });
+        return count(board, 0, 0);
+    }
+
+    std::vector<Count> first_row_cofactors(const Board& board, int order) {
+        n = order;
+        ++stamp;
+        for (int i = 1; i < n; ++i) {
+            supports[i] = 0;
+            for (int j = 0; j < n; ++j) {
+                if (board[i * n + j] != '0') supports[i] |= Mask{1} << j;
+            }
+        }
+        std::vector<Count> result(n);
+        const Mask full = (Mask{1} << n) - 1;
+        for (int col = 0; col < n; ++col)
+            result[col] = prefix(board, n - 1, full ^ (Mask{1} << col));
+        return result;
+    }
+
+private:
+    static constexpr int MAX_ORDER = 18;
+    int n = 0;
+    std::uint64_t stamp = 0;
+    std::array<int, MAX_ORDER> rows{};
+    std::array<Mask, MAX_ORDER> supports{};
+    std::vector<std::uint64_t> seen = std::vector<std::uint64_t>(1u << MAX_ORDER);
+    std::vector<Count> cached = std::vector<Count>(1u << MAX_ORDER);
+
+    Count prefix(const Board& board, int row, Mask columns) {
+        if (row == 0) return 1;
+        if (seen[columns] == stamp) return cached[columns];
+        Count total = 0;
+        for (Mask open = supports[row] & columns; open; open &= open - 1) {
+            const Mask bit = open & -open;
+            const int col = __builtin_ctz(bit);
+            total += (board[row * n + col] - '0') * prefix(board, row - 1, columns ^ bit);
+        }
+        seen[columns] = stamp;
+        return cached[columns] = total;
+    }
+
+    Count count(const Board& board, int depth, Mask used) {
+        if (depth == n) return 1;
+        if (seen[used] == stamp) return cached[used];
+        const int row = rows[depth];
+        Count total = 0;
+        for (Mask open = supports[row] & ~used; open; open &= open - 1) {
+            const Mask bit = open & -open;
+            const int col = __builtin_ctz(bit);
+            total += (board[row * n + col] - '0') * count(board, depth + 1, used | bit);
+        }
+        seen[used] = stamp;
+        return cached[used] = total;
+    }
+};
+
+bool deficient_margins(const Board& board, int n) {
+    if (board.size() != static_cast<std::size_t>(n * n)) return false;
+    for (int i = 0; i < n; ++i) {
+        int row = 0, col = 0;
+        for (int j = 0; j < n; ++j) {
+            const char cell = board[i * n + j];
+            if (cell < '0' || cell > '3') return false;
+            row += cell - '0';
+            col += board[j * n + i] - '0';
+        }
+        if (row != (i == 0 ? 2 : 3) || col != row) return false;
+    }
+    return true;
+}
+
+void sort_tied_labels(Board& board, int n) {
+    Board next(board.size(), '0');
+    std::vector<int> indices(n);
+    do {
+        next = board;
+        std::iota(indices.begin(), indices.end(), 0);
+        std::sort(indices.begin() + 1, indices.end(), [&](int lhs, int rhs) {
+            return next.compare(lhs * n, n, next, rhs * n, n) > 0;
+        });
+        Board rows(board.size(), '0');
+        for (int i = 0; i < n; ++i)
+            rows.replace(i * n, n, next, indices[i] * n, n);
+        std::iota(indices.begin(), indices.end(), 0);
+        std::sort(indices.begin() + 1, indices.end(), [&](int lhs, int rhs) {
+            for (int i = 0; i < n; ++i) {
+                if (rows[i * n + lhs] != rows[i * n + rhs])
+                    return rows[i * n + lhs] > rows[i * n + rhs];
+            }
+            return false;
+        });
+        for (int i = 0; i < n; ++i)
+            for (int j = 0; j < n; ++j)
+                board[i * n + j] = rows[i * n + indices[j]];
+    } while (board != next);
+}
+
+// Refine a side- and defect-preserving vertex coloring. A repeated
+// entry contributes once per copy. The final serialization is always a
+// row/column permutation of the input, including when colors still tie.
+void sort_labels(Board& board, int n) {
+    constexpr int max_vertices = 36;
+    std::array<std::array<int, 3>, max_vertices> neighbors{};
+    std::array<int, max_vertices> degrees{};
+    std::array<unsigned, max_vertices> colors{}, next_colors{}, keys{};
+    std::array<int, max_vertices> indices{};
+    for (int row = 0; row < n; ++row) {
+        for (int col = 0; col < n; ++col) {
+            for (int copies = board[row * n + col] - '0'; copies > 0; --copies) {
+                neighbors[row][degrees[row]++] = n + col;
+                neighbors[n + col][degrees[n + col]++] = row;
+            }
+        }
+    }
+    for (int vertex = 0; vertex < 2 * n; ++vertex)
+        colors[vertex] = vertex == 0 ? 0 : vertex < n ? 1 : vertex == n ? 2 : 3;
+    std::iota(indices.begin(), indices.begin() + 2 * n, 0);
+
+    unsigned classes = n == 1 ? 2 : 4;
+    while (classes < static_cast<unsigned>(2 * n)) {
+        unsigned count = 0;
+        for (int begin = 0; begin < 2 * n;) {
+            int end = begin + 1;
+            while (end < 2 * n && colors[indices[begin]] == colors[indices[end]]) ++end;
+            if (end - begin > 1) {
+                for (int index = begin; index < end; ++index) {
+                    const int vertex = indices[index];
+                    std::array<unsigned, 3> adjacent{};
+                    for (int port = 0; port < degrees[vertex]; ++port)
+                        adjacent[port] = 1 + colors[neighbors[vertex][port]];
+                    if (adjacent[0] > adjacent[1]) std::swap(adjacent[0], adjacent[1]);
+                    if (adjacent[1] > adjacent[2]) std::swap(adjacent[1], adjacent[2]);
+                    if (adjacent[0] > adjacent[1]) std::swap(adjacent[0], adjacent[1]);
+                    keys[vertex] = (adjacent[0] << 12) | (adjacent[1] << 6) | adjacent[2];
+                }
+                std::sort(indices.begin() + begin, indices.begin() + end,
+                          [&](int a, int b) { return keys[a] < keys[b]; });
+            }
+            next_colors[indices[begin]] = count++;
+            for (int index = begin + 1; index < end; ++index) {
+                count += keys[indices[index - 1]] != keys[indices[index]];
+                next_colors[indices[index]] = count - 1;
+            }
+            begin = end;
+        }
+        colors = next_colors;
+        if (count == classes) {
+            sort_tied_labels(board, n);
+            return;
+        }
+        classes = count;
+    }
+    Board ordered(board.size(), '0');
+    for (int row = 0; row < n; ++row)
+        for (int col = 0; col < n; ++col)
+            ordered[row * n + col] = board[indices[row] * n + indices[n + col] - n];
+    board = std::move(ordered);
+}
+
+Board split(const Board& augmented, int n, int col, int first, int second) {
+    Board result((n + 1) * (n + 1), '0');
+    result[col] = result[n] = '1';
+    for (int row = 0; row < n; ++row) {
+        const int index = (row + 1) * (n + 1);
+        result.replace(index, n, augmented, row * n, n);
+        const int chosen = (row == first) + (row == second);
+        result[index + col] = '0' + chosen;
+        result[index + n] = augmented[row * n + col] - chosen;
+    }
+    return result;
+}
+
+// If the cutoff reaches the smaller cubic minimum, the
+// deficient row touches the deficient column, and merging leaves a cubic seed.
+void lift_cubic_boundary(Boards& result, const Boards& input, int n, Count cutoff,
+                         Permanent& permanent) {
+    for (const auto& [seed, value] : input) {
+        if (value > 2 * cutoff / 3) continue;
+        Board cubic = seed;
+        ++cubic[0];
+        const Count cubic_value = permanent(cubic, n);
+        if (cubic_value > cutoff) continue;
+        for (int col = 0; col < n; ++col) {
+            for (int row = 0; row < n; ++row) {
+                if (cubic[row * n + col] == '0') continue;
+                Board child = split(cubic, n, col, row, -1);
+                for (int index = 0; index < n + 1; ++index) {
+                    const int start = index * (n + 1);
+                    std::swap(child[start], child[start + col]);
+                }
+                if (!deficient_margins(child, n + 1) || permanent(child, n + 1) != cubic_value)
+                    throw std::runtime_error("Invalid cubic-boundary reconstruction.");
+                sort_labels(child, n + 1);
+                result.emplace(std::move(child), cubic_value);
+            }
+        }
+    }
+}
+
+Boards lift(const Boards& input, int n, Count cutoff, Permanent& permanent) {
+    Boards result;
+    for (const auto& entry : input) {
+        if (entry.second > 3 * cutoff / 4) continue;
+        Board augmented = entry.first;
+        const auto cofactors = permanent.first_row_cofactors(augmented, n);
+        for (int col = 1; col < n; ++col) {
+            ++augmented[col];
+            const Count value = entry.second + cofactors[col];
+            if (value <= cutoff) {
+                std::vector<int> copies;
+                for (int row = 0; row < n; ++row)
+                    copies.insert(copies.end(), augmented[row * n + col] - '0', row);
+                if (copies.size() != 4) throw std::runtime_error("Invalid merged column.");
+                for (int other = 1; other < 4; ++other) {
+                    Board child = split(augmented, n, col, copies[0], copies[other]);
+                    if (!deficient_margins(child, n + 1))
+                        throw std::runtime_error("Invalid reconstructed margins.");
+                    sort_labels(child, n + 1);
+                    const auto [position, inserted] = result.try_emplace(child, value);
+                    if (!inserted && position->second != value)
+                        throw std::runtime_error("Inconsistent permanent of a reconstruction.");
+                }
+            }
+            --augmented[col];
+        }
+    }
+    return result;
+}
+
+void report_cubic(const Boards& seeds, int n, Count cutoff, Permanent& permanent) {
+    Count minimum = 0;
+    Board witness;
+    for (const auto& seed : seeds) {
+        Board augmented = seed.first;
+        ++augmented[0];
+        const Count value = permanent(augmented, n);
+        if (witness.empty() || value < minimum || (value == minimum && augmented < witness)) {
+            minimum = value;
+            witness = std::move(augmented);
+        }
+    }
+    const bool certified = 2 * minimum / 3 <= cutoff;
+    std::cout << "cubic " << n << ' ' << minimum << ' '
+              << (certified ? "exact" : "upper-bound") << std::endl;
+    std::cout << "cubic-witness " << witness << std::endl;
+}
+
+int main(int argc, char** argv) {
+    if (argc != 4) return 2;
+    const int last = std::stoi(argv[3]);
+    if (last < 10 || last > 18) return 2;
+    std::vector<Count> cutoffs(last + 1);
+    cutoffs[last] = std::stoull(argv[2]);
+    for (int n = last; n > 10; --n) cutoffs[n - 1] = 3 * cutoffs[n] / 4;
+    Count cutoff = cutoffs[10];
+    std::ifstream base(argv[1]);
+    Permanent permanent;
+    Boards boards;
+    Board board;
+    Count value;
+    while (base >> value >> board) {
+        if (!deficient_margins(board, 10) || value > cutoff || permanent(board, 10) != value)
+            throw std::runtime_error("Invalid seed.");
+        sort_labels(board, 10);
+        boards.emplace(board, value);
+    }
+    if (!base.eof() || boards.empty()) return 2;
+    for (int n = 10; n <= last; ++n) {
+        const auto witness = std::min_element(boards.begin(), boards.end(), [](const auto& a, const auto& b) {
+            return a.second < b.second || (a.second == b.second && a.first < b.first);
+        });
+        if (permanent(witness->first, n) != witness->second)
+            throw std::runtime_error("Failed witness replay.");
+        std::cout << n << ' ' << cutoff << ' ' << boards.size() << ' ' << witness->second << std::endl;
+        std::cout << "witness " << witness->first << std::endl;
+        if (n >= 17) report_cubic(boards, n, cutoff, permanent);
+        if (n == last) break;
+        cutoff = cutoffs[n + 1];
+        if (cutoff >= 2 * witness->second)
+            throw std::runtime_error("Doubled entry in deficient row needs a separate lift.");
+        Boards next = lift(boards, n, cutoff, permanent);
+        if (cutoff >= (3 * witness->second + 1) / 2)
+            lift_cubic_boundary(next, boards, n, cutoff, permanent);
+        boards.swap(next);
+        if (boards.empty()) {
+            std::cout << "certified lower bound " << n + 1 << ' ' << cutoff + 1 << std::endl;
+            break;
+        }
+    }
+}
