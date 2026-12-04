@@ -1,0 +1,5 @@
+# Prior art and scope
+
+[Yair Lavi's Conjecture 24 entry](https://yair-lavi.com/mincs-list/conjecture-24/index.html) lists the original fixed-margin binary attainment conjecture as open. This package gives a restriction on cubic minimizers. [Voorhoeve's lower bounds](https://ir.cwi.nl/pub/6832/6832D.pdf) underpin the previously filed cutoff used in the applications. The [earlier switch for one distinguished double](https://github.com/1337isnot1337/solved-conjectures/issues/139#issuecomment-7343906937) treats a four-cycle when the other double remains in place. The [previous two-edge-cut result](https://github.com/1337isnot1337/solved-conjectures/issues/139#issuecomment-7423437723) gives the simple core and the at-most-two bound.
+
+A search of arXiv for cubic bipartite perfect matching counts and a search of the upstream research tree and Minc coordination issue found no previous joint replacement for adjacent inserted edges or inserted edges opposite on a four-cycle. [Esperet et al.](https://arxiv.org/abs/1012.2878) give related lower bounds on matching counts in cubic graphs. The simultaneous replacement here compares cubic boards of the same order.
