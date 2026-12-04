@@ -1,0 +1,12 @@
+unrestricted lower bound 20 1281
+unrestricted lower bound 21 1709
+unrestricted lower bound 22 2279
+order 38
+unrestricted lower bound 227559
+at least one repetition 284448
+triple 512007
+at least two repetitions 327114
+disconnected 512007
+cut shore 2 profiles [(3, 2), (4, 1), (6, 3)] bound 341336
+cut shore 3 profiles [(4, 2), (4, 4), (5, 3), (5, 4), (6, 2), (8, 1), (9, 6), (10, 5), (12, 3), (18, 9)] bound 320000
+other cuts 288000
