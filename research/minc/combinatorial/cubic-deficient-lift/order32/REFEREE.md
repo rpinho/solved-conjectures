@@ -1,0 +1,7 @@
+# Independent review
+
+**HOLDS.** Claude Opus 5.5 independently derived all four inverse cases from the four-copy identity and the cubic row average. It checked the cutoff schedule and identified completeness of the order-17 extremal list as the strongest computational dependency. Claude Sonnet 5.5 independently derived the nonbinary bound for both triple and double entries, including when the suppression adds a parallel copy. It reproduced the strict order-32 comparison by integer arithmetic.
+
+The order-one replay begins from the sole matrix of order one and tests its small lists against labeled exhaustive enumeration. The independent order-ten replay starts with row recursion. At order 17 the cutoffs are inclusive at 340. At order 18 they are inclusive at 454. The methods agree on emptiness at the final cutoff. As an additional control, an independently derived cofactor test checked 384 exact cofactors of the permanent-340 seeds. Normalizing the 24 supplied representatives produces nine classes, matching the independent enumeration. Together with the previously reproduced absence of permanent 341, this excludes the cutoff 455. The matching replay validates all line sums and reproduces the binary witness's permanent. [Order-one replay](independent-output.txt) · [Order-ten replay](lift-output.txt) · [Witness and comparison](order32-output.txt).
+
+The strict comparison excludes nonbinary minimizers. Computing the value of the cubic order-32 minimum and extending the result to general margins and orders remain open in this work.

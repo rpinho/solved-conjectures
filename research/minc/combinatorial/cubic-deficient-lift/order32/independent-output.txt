@@ -1,0 +1,238 @@
+c24_vlow N=18 T=454 restricted=yes
+cutoffs: T_1=2 T_2=3 T_3=4 T_4=6 T_5=9 T_6=13 T_7=18 T_8=24 T_9=33 T_10=45 T_11=60 T_12=80 T_13=107 T_14=143 T_15=191 T_16=255 T_17=340 T_18=454
+base: V(1) = {[2]}
+level 1  T=2  mode=base  candidates=1  classes=1
+  v(1) = 2   (exact)
+  deficient-row cases: 1a=0 1b=1 2a=0 2b=0
+  perm histogram: 2:1
+  brute force: 1 matrices of V(1), 1 low classes -> MATCH
+  u(1) = 3 (exact)
+  b_binary(1) >= 5
+  nb_nonbinary(1) = 3 (exact)
+  => binary question undecided at this cutoff (raise T)
+
+level 2  T=3  mode=all-4-cases  candidates=1  classes=1
+  v(2) = 3   (exact)
+  deficient-row cases: 1a=0 1b=0 2a=1 2b=0
+  perm histogram: 3:1
+  cutoff lemma: v(1) = 2; 2T < 3v(1)? no (general 4-case step required)
+  brute force: 3 matrices of V(2), 1 low classes -> MATCH
+  u(2) = 5 (exact)
+  b_binary(2) >= 6
+  nb_nonbinary(2) = 5 (exact)
+  => binary question undecided at this cutoff (raise T)
+  5/2 bound: nb(2) >= u(1)+v(1) >= 5
+
+level 3  T=4  mode=2b-only  candidates=2  classes=2
+  v(3) = 4   (exact)
+  deficient-row cases: 1a=0 1b=0 2a=0 2b=2
+  perm histogram: 4:2
+  cutoff lemma: v(2) = 3; 2T < 3v(2)? yes (only 2b boards, checked)
+  brute force: 35 matrices of V(3), 2 low classes -> MATCH
+  u(3) = 6 (exact)
+  b_binary(3) = 6 (exact)
+  nb_nonbinary(3) >= 8
+  => all u(3)-minimisers are binary (certified)
+  5/2 bound: nb(3) >= u(2)+v(2) >= 8
+
+level 4  T=6  mode=all-4-cases  candidates=17  classes=5
+  v(4) = 6   (exact)
+  deficient-row cases: 1a=0 1b=0 2a=1 2b=4
+  perm histogram: 6:5
+  cutoff lemma: v(3) = 4; 2T < 3v(3)? no (general 4-case step required)
+  brute force: 1081 matrices of V(4), 5 low classes -> MATCH
+  u(4) = 9 (exact)
+  b_binary(4) = 9 (exact)
+  nb_nonbinary(4) = 10 (exact)
+  => all u(4)-minimisers are binary (certified)
+  5/2 bound: nb(4) >= u(3)+v(3) >= 10
+
+level 5  T=9  mode=all-4-cases  candidates=37  classes=13
+  v(5) = 8   (exact)
+  deficient-row cases: 1a=0 1b=0 2a=1 2b=12
+  perm histogram: 8:8 9:5
+  cutoff lemma: v(4) = 6; 2T < 3v(4)? no (general 4-case step required)
+  brute force: 70512 matrices of V(5), 13 low classes -> MATCH
+  u(5) = 12 (exact)
+  b_binary(5) = 12 (exact)
+  nb_nonbinary(5) >= 15
+  => all u(5)-minimisers are binary (certified)
+  5/2 bound: nb(5) >= u(4)+v(4) >= 15
+
+level 6  T=13  mode=all-4-cases  candidates=176  classes=53
+  v(6) = 11   (exact)
+  deficient-row cases: 1a=0 1b=0 2a=5 2b=48
+  perm histogram: 11:2 12:40 13:11
+  cutoff lemma: v(5) = 8; 2T < 3v(5)? no (general 4-case step required)
+  u(6) = 17 (exact)
+  b_binary(6) = 17 (exact)
+  nb_nonbinary(6) = 20 (exact)
+  => all u(6)-minimisers are binary (certified)
+  5/2 bound: nb(6) >= u(5)+v(5) >= 20
+
+level 7  T=18  mode=all-4-cases  candidates=736  classes=197
+  v(7) = 15   (exact)
+  deficient-row cases: 1a=0 1b=0 2a=15 2b=182
+  perm histogram: 15:2 16:65 17:19 18:111
+  cutoff lemma: v(6) = 11; 2T < 3v(6)? no (general 4-case step required)
+  u(7) = 24 (exact)
+  b_binary(7) = 24 (exact)
+  nb_nonbinary(7) = 28 (exact)
+  => all u(7)-minimisers are binary (certified)
+  5/2 bound: nb(7) >= u(6)+v(6) >= 28
+
+level 8  T=24  mode=all-4-cases  candidates=2439  classes=649
+  v(8) = 21   (exact)
+  deficient-row cases: 1a=0 1b=0 2a=28 2b=621
+  perm histogram: 21:9 22:93 23:69 24:478
+  cutoff lemma: v(7) = 15; 2T < 3v(7)? no (general 4-case step required)
+  u(8) = 33 (exact)
+  b_binary(8) = 33 (exact)
+  nb_nonbinary(8) >= 38
+  => all u(8)-minimisers are binary (certified)
+  5/2 bound: nb(8) >= u(7)+v(7) >= 38
+
+level 9  T=33  mode=all-4-cases  candidates=6530  classes=1921
+  v(9) = 28   (exact)
+  deficient-row cases: 1a=0 1b=0 2a=16 2b=1905
+  perm histogram: 28:5 29:18 30:220 31:232 32:1088 33:358
+  cutoff lemma: v(8) = 21; 2T < 3v(8)? no (general 4-case step required)
+  u(9) = 42 (exact)
+  b_binary(9) = 42 (exact)
+  nb_nonbinary(9) >= 51
+  => all u(9)-minimisers are binary (certified)
+  5/2 bound: nb(9) >= u(8)+v(8) >= 53
+
+level 10  T=45  mode=all-4-cases  candidates=23233  classes=8054
+  v(10) = 40   (exact)
+  deficient-row cases: 1a=0 1b=0 2a=8 2b=8046
+  perm histogram: 40:165 41:239 42:1495 43:946 44:4021 45:1188
+  cutoff lemma: v(9) = 28; 2T < 3v(9)? no (general 4-case step required)
+  u(10) = 60 (exact)
+  b_binary(10) = 60 (exact)
+  nb_nonbinary(10) >= 69
+  => all u(10)-minimisers are binary (certified)
+  5/2 bound: nb(10) >= u(9)+v(9) >= 70
+
+level 11  T=60  mode=all-4-cases  candidates=96477  classes=32155
+  v(11) = 54   (exact)
+  deficient-row cases: 1a=0 1b=0 2a=36 2b=32119
+  perm histogram: 54:45 55:201 56:2134 57:1834 58:7172 59:4558 60:16211
+  cutoff lemma: v(10) = 40; 2T < 3v(10)? no (general 4-case step required)
+  u(11) = 83 (exact)
+  b_binary(11) = 83 (exact)
+  nb_nonbinary(11) >= 92
+  => all u(11)-minimisers are binary (certified)
+  5/2 bound: nb(11) >= u(10)+v(10) >= 100
+
+level 12  T=80  mode=2b-only  candidates=280587  classes=87041
+  v(12) = 74   (exact)
+  deficient-row cases: 1a=0 1b=0 2a=0 2b=87041
+  perm histogram: 74:61 75:401 76:4889 77:4975 78:17742 79:13715 80:45258
+  cutoff lemma: v(11) = 54; 2T < 3v(11)? yes (only 2b boards, checked)
+  u(12) = 113 (exact)
+  b_binary(12) = 113 (exact)
+  nb_nonbinary(12) >= 122
+  => all u(12)-minimisers are binary (certified)
+  5/2 bound: nb(12) >= u(11)+v(11) >= 135
+
+level 13  T=107  mode=2b-only  candidates=509301  classes=169659
+  v(13) = 100   (exact)
+  deficient-row cases: 1a=0 1b=0 2a=0 2b=169659
+  perm histogram: 100:18 101:109 102:1768 103:2941 104:21902 105:17527 106:75850 107:49544
+  cutoff lemma: v(12) = 74; 2T < 3v(12)? yes (only 2b boards, checked)
+  u(13) = 153 (exact)
+  b_binary(13) = 153 (exact)
+  nb_nonbinary(13) >= 162
+  => all u(13)-minimisers are binary (certified)
+  5/2 bound: nb(13) >= u(12)+v(12) >= 185
+
+level 14  T=143  mode=2b-only  candidates=607188  classes=230971
+  v(14) = 137   (exact)
+  deficient-row cases: 1a=0 1b=0 2a=0 2b=230971
+  perm histogram: 137:9 138:822 139:1704 140:15469 141:18368 142:113682 143:80917
+  cutoff lemma: v(13) = 100; 2T < 3v(13)? yes (only 2b boards, checked)
+  u(14) = 209 (exact)
+  b_binary(14) = 209 (exact)
+  nb_nonbinary(14) >= 216
+  => all u(14)-minimisers are binary (certified)
+  5/2 bound: nb(14) >= u(13)+v(13) >= 250
+
+level 15  T=191  mode=2b-only  candidates=166353  classes=69185
+  v(15) = 187   (exact)
+  deficient-row cases: 1a=0 1b=0 2a=0 2b=69185
+  perm histogram: 187:27 188:1276 189:2682 190:29704 191:35496
+  cutoff lemma: v(14) = 137; 2T < 3v(14)? yes (only 2b boards, checked)
+  u(15) = 286 (exact)
+  b_binary(15) = 286 (exact)
+  nb_nonbinary(15) >= 288
+  => all u(15)-minimisers are binary (certified)
+  5/2 bound: nb(15) >= u(14)+v(14) >= 343
+
+level 16  T=255  mode=2b-only  candidates=1257  classes=563
+  v(16) = 254   (exact)
+  deficient-row cases: 1a=0 1b=0 2a=0 2b=563
+  perm histogram: 254:176 255:387
+  cutoff lemma: v(15) = 187; 2T < 3v(15)? yes (only 2b boards, checked)
+  u(16) >= 384
+  b_binary(16) >= 384
+  nb_nonbinary(16) >= 384
+  => binary question undecided at this cutoff (raise T)
+  5/2 bound: nb(16) >= u(15)+v(15) >= 468
+
+level 17  T=340  mode=2b-only  candidates=9  classes=9
+  v(17) = 340   (exact)
+  deficient-row cases: 1a=0 1b=0 2a=0 2b=9
+  perm histogram: 340:9
+  cutoff lemma: v(16) = 254; 2T < 3v(16)? yes (only 2b boards, checked)
+  u(17) >= 512
+  b_binary(17) >= 512
+  nb_nonbinary(17) >= 512
+  => binary question undecided at this cutoff (raise T)
+  5/2 bound: nb(17) >= u(16)+v(16) >= 635
+
+level 18  T=454  mode=2b-only  candidates=0  classes=0
+  v(18) >= 455   (no board with perm <= T)
+  deficient-row cases: 1a=0 1b=0 2a=0 2b=0
+  perm histogram:
+  cutoff lemma: v(17) = 340; 2T < 3v(17)? yes (only 2b boards, checked)
+  u(18) >= 683
+  b_binary(18) >= 683
+  nb_nonbinary(18) >= 683
+  => binary question undecided at this cutoff (raise T)
+  5/2 bound: nb(18) >= u(17)+v(17) >= 850
+
+binary certification thresholds (needs explicit binary witness):
+  n= 2  v(n-1) = 2  -> binary cubic 2x2 with perm <= 4 certifies
+  n= 3  v(n-1) = 3  -> binary cubic 3x3 with perm <= 7 certifies
+  n= 4  v(n-1) = 4  -> binary cubic 4x4 with perm <= 9 certifies
+  n= 5  v(n-1) = 6  -> binary cubic 5x5 with perm <= 14 certifies
+  n= 6  v(n-1) = 8  -> binary cubic 6x6 with perm <= 19 certifies
+  n= 7  v(n-1) = 11  -> binary cubic 7x7 with perm <= 27 certifies
+  n= 8  v(n-1) = 15  -> binary cubic 8x8 with perm <= 37 certifies
+  n= 9  v(n-1) = 21  -> binary cubic 9x9 with perm <= 52 certifies
+  n=10  v(n-1) = 28  -> binary cubic 10x10 with perm <= 69 certifies
+  n=11  v(n-1) = 40  -> binary cubic 11x11 with perm <= 99 certifies
+  n=12  v(n-1) = 54  -> binary cubic 12x12 with perm <= 134 certifies
+  n=13  v(n-1) = 74  -> binary cubic 13x13 with perm <= 184 certifies
+  n=14  v(n-1) = 100  -> binary cubic 14x14 with perm <= 249 certifies
+  n=15  v(n-1) = 137  -> binary cubic 15x15 with perm <= 342 certifies
+  n=16  v(n-1) = 187  -> binary cubic 16x16 with perm <= 467 certifies
+  n=17  v(n-1) = 254  -> binary cubic 17x17 with perm <= 634 certifies
+  n=18  v(n-1) = 340  -> binary cubic 18x18 with perm <= 849 certifies
+  n=19  v(n-1) >= 455  -> binary cubic 19x19 with perm <= 1137 certifies
+  n=20  v(n-1) >= 607  -> binary cubic 20x20 with perm <= 1517 certifies
+  n=21  v(n-1) >= 810  -> binary cubic 21x21 with perm <= 2024 certifies
+  n=22  v(n-1) >= 1080  -> binary cubic 22x22 with perm <= 2699 certifies
+  n=23  v(n-1) >= 1440  -> binary cubic 23x23 with perm <= 3599 certifies
+  n=24  v(n-1) >= 1920  -> binary cubic 24x24 with perm <= 4799 certifies
+  n=25  v(n-1) >= 2560  -> binary cubic 25x25 with perm <= 6399 certifies
+  n=26  v(n-1) >= 3414  -> binary cubic 26x26 with perm <= 8534 certifies
+  n=27  v(n-1) >= 4552  -> binary cubic 27x27 with perm <= 11379 certifies
+  n=28  v(n-1) >= 6070  -> binary cubic 28x28 with perm <= 15174 certifies
+  n=29  v(n-1) >= 8094  -> binary cubic 29x29 with perm <= 20234 certifies
+  n=30  v(n-1) >= 10792  -> binary cubic 30x30 with perm <= 26979 certifies
+  n=31  v(n-1) >= 14390  -> binary cubic 31x31 with perm <= 35974 certifies
+  n=32  v(n-1) >= 19187  -> binary cubic 32x32 with perm <= 47967 certifies
+max canonical leaves per board: 64
+ALL CHECKS PASSED
