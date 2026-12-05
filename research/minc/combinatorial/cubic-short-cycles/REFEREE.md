@@ -1,0 +1,7 @@
+# Independent review
+
+**HOLDS for the stated conditional short-cycle bound.** Claude Sonnet 5.5 independently rebuilt the four-child degree-four expansion, identified the child carrying the shortened terminal path, and derived the same ratio bound from the earlier terminal completion inequalities. Its verdict was HOLDS WITH CAVEATS because its review took those published inequalities and the order-20 lower-bound seed as inputs. The respective earlier certificates cover both. [Terminal completion proof and audit](https://github.com/1337isnot1337/solved-conjectures/issues/139#issuecomment-7430322224) · [Order-20 seed certificate](https://github.com/1337isnot1337/solved-conjectures/issues/139#issuecomment-7415192990).
+
+The main scope objection is essential. Inserting a doubled path into the all-ones order-three cubic core gives an order-four nonbinary board of permanent 10. The marked edge in its suppressed core lies on a four-cycle, yet the board is below the claimed lower bound for a minimizer. The zero-diagonal binary order-four board has permanent 9, so the nonbinary board fails the minimality hypothesis. The exact replay includes this control.
+
+The path checks independently counted 2,000 deficient boards, including 559 with parallel edges at the deficient row, 443 with adjacent terminals and a simple deficient row, and 998 separated-terminal expansions. Two different integer algorithms reproduced all four binary witness counts. The exact arithmetic check uses the rational bound $`2849/1000`$ and the integer recurrence for the applications.
